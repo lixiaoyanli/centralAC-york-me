@@ -1,0 +1,3469 @@
+{
+  "query": {
+    "deviceId": "861883041109262",
+    "categoryCode": "connector.device.type.VRVWifiWireController",
+    "productCode": "YCWA15NCWQ/BQ",
+    "partnerId": "1302"
+  },
+  "deviceInfo": {
+    "categoryCode": "connector.device.type.VRVWifiWireController",
+    "productCode": "YCWA15NCWQ/BQ",
+    "deviceId": "T6128000007V8S7",
+    "partnerId": "1001",
+    "detail": {
+      "partner": {
+        "id": "1001"
+      },
+      "deviceId": "861883041109262",
+      "serialNumber": "1B00000056800000123698",
+      "comModuleId": "T6128000007V8S7",
+      "nickname": "空气管家",
+      "connectionType": "wifi",
+      "homeId": "274777",
+      "brand": {
+        "code": "Hisense",
+        "name": "hx"
+      },
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "code": "YCWA15NCWQ/BQ",
+        "name": "约克空气盒子",
+        "featureCode": "nbiot_5g",
+        "smallIcon888": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102556819_lFDD6OXb.png",
+        "largeIcon8888": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102572201_XEaGPj23.png",
+        "smallIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102556819_lFDD6OXb.png",
+        "largeIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102572201_XEaGPj23.png"
+      },
+      "bindStatus": "0",
+      "bindDate": 1691826962000,
+      "infraredCodeId": "",
+      "gatewayName": "",
+      "deviceInfo": {
+        "hwVersion": "1.0",
+        "swVersion": "1.0"
+      },
+      "additional": "{\"period\":65535,\"systemNos\":\"00\",\"iuCount\":4,\"ouCount\":1}",
+      "states": {
+        "onlineStatus": "1",
+        "powerStatus": "1",
+        "realTemperature": "24",
+        "humidity": "65",
+        "pm25": "54",
+        "tvoc": "3",
+        "co2": "1800",
+        "senseSwitch": "0",
+        "senseState": "2",
+        "windFollow": "1",
+        "filterStatus": "0",
+        "wetFilmStatus": "0",
+        "coreBodyStatus": "0",
+        "efficientVentilationFilterStatus": "0",
+        "returnAirPrimaryFilterStatus": "0",
+        "FaultCentralAC": "0",
+        "fault": "0",
+        "Fault.CentralAC": "2",
+        "setHumidity": "70",
+        "autoWind": "1",
+        "windSpeed": "2",
+        "workMode": "",
+        "filterResetSwitch": "0",
+        "modeConflict": "1",
+        "keyLock": "0",
+        "backLightBrightness": "2",
+        "pilotLightBrightness": "2",
+        "pilotLightAuto": "0",
+        "touchSoundSwitch": "1",
+        "screenTime": "2",
+        "screenBright": "1",
+        "doNotDisturbMode": "0"
+      },
+      "originalState": "",
+      "stateSyncMode": 1,
+      "meshRole": 1,
+      "supportDeviceTm": 1
+    }
+  },
+  "network": {
+    "connected": true,
+    "status": "1",
+    "wifiConnected": true,
+    "mobileDataConnected": false
+  },
+  "accountInfo": {
+    "subscriberId": "1550001078",
+    "customerId": "1515788230",
+    "loginname": "17864216837",
+    "token": "19dCYNABRIq8QDKoJTL6Oup6b0N42iTERUDzN0JGEqx-KjEHnBBSv7K8V07e9gBGqE4SiIJVpB5Tfxv8CHQqOjODlCemQOOYWGa3TtcTCQ5p3oW456-2z3f42Sx5lrkTOZoDc20gKDfhbv_MTsHm-j1DIjkH-41_TYZ--_w_AdesVU5YmGvQyv7tASo3S6j9_SbSwLEGwF",
+    "tokenCreateTime": "1686311009",
+    "tokenExpiredTime": "259200",
+    "refreshToken": "190BkJAA-pN0DtRzjCKLBODP5ZljaF1lE1oB62DXqMMoTaIhqJN4v93RPP_Ced4GErw2XxaWLXrz7SP3IeKw4LWp86fmp8KnrK3WVpM5BpgVwzADtoCsocj1-b7_dminkspdIOS7fCNjhUkaehR7ck1BRMvBrzyVUFehXHI_q5RDlGIGmHs-7Zav8WosjqQWBDeYvtSK69",
+    "refreshTokenExpiredTime": "7776000",
+    "anonymous": false
+  },
+  "accountProfile": {
+    "nickName": "卡A1234",
+    "avatarUrl": "https://hitvsit.oss-cn-hangzhou.aliyuncs.com/9-0-2NUe8Zv0H4QWHqMvT48G6rcVNsf?Expires=4833322933&OSSAccessKeyId=LTAI5tNv4zEY1BW4GshuF6n5&Signature=QKTlNttOJPK54iU0Y2AG8TD9zGc%3D",
+    "phone": "17864216837"
+  },
+  "appBaseInfo": {
+    "appName": "海信爱家",
+    "packageName": "com.hisense.HsShare3P5",
+    "appVersionCode": "5.12.1.4",
+    "appVersionName": "5.12.1",
+    "deviceId": "862fff02fffefff00000fffe0e56c406cf1e6179a7634ae41d450fb0"
+  },
+  "webViewInfo": {
+    "statusBar": {
+      "height": 10
+    },
+    "isHideBottomToolBar": false,
+    "isHideNavigation": true,
+    "webSDK": {
+      "version": "410"
+    },
+    "addTopSafePadding": false
+  },
+  "deviceFunctionView": {
+    "categoryCode": "connector.device.type.VRVWifiWireController",
+    "productCode": "YCWA15NCWQ/BQ",
+    "partnerId": "1302",
+    "deviceId": "123451234512345:center-00-00",
+    "functions": [
+      {
+        "code": "connector.device.function.Online",
+        "name": "在线状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "onlineAndOffline",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Offline",
+                "name": "离线",
+                "stateName": "离线",
+                "commandName": "离线"
+              },
+              {
+                "value": "1",
+                "code": "Online",
+                "name": "在线",
+                "stateName": "在线",
+                "commandName": "在线"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "onlineStatus",
+            "name": "在线状态",
+            "type": "1",
+            "attribute": "onlineAndOffline",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PowerControl",
+        "name": "开关",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.Power",
+          "params": [
+            {
+              "attribute": "onAndOff",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "onAndOff",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "powerStatus",
+            "name": "开关机状态",
+            "type": "1",
+            "attribute": "onAndOff",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.Modes",
+        "name": "模式",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetModes",
+          "params": [
+            {
+              "attribute": "modes",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "modes",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "5",
+                "code": "AutoDehumidification",
+                "name": "自动除湿",
+                "stateName": "自动除湿",
+                "commandName": "自动除湿",
+                "seq": 1
+              },
+              {
+                "value": "1",
+                "code": "Cold",
+                "name": "制冷",
+                "stateName": "制冷",
+                "commandName": "制冷"
+              },
+              {
+                "value": "3",
+                "code": "Wind",
+                "name": "送风",
+                "stateName": "送风",
+                "commandName": "送风"
+              },
+              {
+                "value": "0",
+                "code": "Auto",
+                "name": "自动",
+                "stateName": "自动",
+                "commandName": "自动"
+              },
+              {
+                "value": "2",
+                "code": "Dehumidification",
+                "name": "除湿",
+                "stateName": "除湿",
+                "commandName": "除湿"
+              },
+              {
+                "value": "4",
+                "code": "Heat",
+                "name": "制热",
+                "stateName": "制热",
+                "commandName": "制热"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "workMode",
+            "name": "工作模式",
+            "type": "1",
+            "attribute": "modes",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.TemperatureControl.Modes",
+        "name": "温度控制",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetTemperature",
+          "params": [
+            {
+              "attribute": "setTemperature",
+              "optional": "0"
+            },
+            {
+              "attribute": "setTemperatureCold",
+              "optional": "0"
+            },
+            {
+              "attribute": "setTemperatureHeat",
+              "optional": "0"
+            },
+            {
+              "attribute": "setTemperatureAuto",
+              "optional": "0"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "setTemperature",
+            "type": "2",
+            "suffix": "℃",
+            "step": "0.5",
+            "value": "[16.0,30.0]"
+          },
+          {
+            "code": "setTemperatureAuto",
+            "type": "2",
+            "suffix": "℃",
+            "step": "0.5",
+            "value": "[19.0,23.0]"
+          },
+          {
+            "code": "setTemperatureCold",
+            "type": "2",
+            "suffix": "℃",
+            "step": "0.5",
+            "value": "[19.0,30.0]"
+          },
+          {
+            "code": "setTemperatureHeat",
+            "type": "2",
+            "suffix": "℃",
+            "step": "0.5",
+            "value": "[16.0,23.0]"
+          }
+        ],
+        "states": [
+          {
+            "code": "setTemperature",
+            "name": "设定温度",
+            "type": "1",
+            "attribute": "setTemperature",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.RealTemperature",
+        "name": "室内温度",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "realTemperature",
+            "type": "2",
+            "suffix": "℃",
+            "step": "",
+            "value": "[-100.0,100.0]"
+          }
+        ],
+        "states": [
+          {
+            "code": "realTemperature",
+            "name": "温度",
+            "type": "1",
+            "attribute": "realTemperature",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.WindSpeed",
+        "name": "风速",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetWindSpeed",
+          "params": [
+            {
+              "attribute": "autoWind",
+              "optional": "0"
+            },
+            {
+              "attribute": "windSpeed",
+              "optional": "0"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "autoWind",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          },
+          {
+            "code": "relativeWindSpeed",
+            "type": "1",
+            "suffix": "",
+            "step": "",
+            "value": "[1,3]"
+          },
+          {
+            "code": "windSpeed",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "3",
+                "code": "Low",
+                "name": "低风",
+                "stateName": "低风",
+                "commandName": "低风"
+              },
+              {
+                "value": "5",
+                "code": "MediumLow",
+                "name": "中低风",
+                "stateName": "中低风",
+                "commandName": "中低风",
+                "seq": 1
+              },
+              {
+                "value": "2",
+                "code": "Medium",
+                "name": "中风",
+                "stateName": "中风",
+                "commandName": "中风"
+              },
+              {
+                "value": "1",
+                "code": "High",
+                "name": "高风",
+                "stateName": "高风",
+                "commandName": "高风"
+              },
+              {
+                "value": "4",
+                "code": "SuperStrong",
+                "name": "超高风",
+                "stateName": "超高风",
+                "commandName": "超高风",
+                "seq": 1
+              },
+              {
+                "value": "6",
+                "code": "Silent",
+                "name": "静音",
+                "stateName": "静音",
+                "commandName": "静音",
+                "seq": 1
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "autoWind",
+            "name": "自动风",
+            "type": "1",
+            "attribute": "autoWind",
+            "isSteady": "1"
+          },
+          {
+            "code": "windSpeed",
+            "name": "风速",
+            "type": "1",
+            "attribute": "windSpeed",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.Fault.CentralAC",
+        "name": "故障",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "Fault",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "1",
+                "code": "E001",
+                "name": "室内机通讯故障",
+                "stateName": "室内机通讯故障",
+                "commandName": "E01"
+              },
+              {
+                "value": "2",
+                "code": "E02",
+                "name": "温度传感器故障",
+                "stateName": "温度传感器故障",
+                "commandName": "E02"
+              },
+              {
+                "value": "3",
+                "code": "F01",
+                "name": "压缩机过载保护",
+                "stateName": "压缩机过载保护",
+                "commandName": "F01"
+              },
+              {
+                "value": "112",
+                "code": "70",
+                "name": "水压警报、水流异常",
+                "stateName": "水压警报、水流异常",
+                "commandName": "水压警报、水流异常"
+              },
+              {
+                "value": "113",
+                "code": "71",
+                "name": "水箱用电加热器恒温器异常",
+                "stateName": "水箱用电加热器恒温器异常",
+                "commandName": "水箱用电加热器恒温器异常"
+              },
+              {
+                "value": "114",
+                "code": "72",
+                "name": "水模块用电加热器恒温器异常",
+                "stateName": "水模块用电加热器恒温器异常",
+                "commandName": "水模块用电加热器恒温器异常"
+              },
+              {
+                "value": "115",
+                "code": "73",
+                "name": "水流开关",
+                "stateName": "水流开关",
+                "commandName": "水流开关"
+              },
+              {
+                "value": "116",
+                "code": "74",
+                "name": "水温过热保护停机",
+                "stateName": "水温过热保护停机",
+                "commandName": "水温过热保护停机"
+              },
+              {
+                "value": "117",
+                "code": "75",
+                "name": "DC水泵异常",
+                "stateName": "DC水泵异常",
+                "commandName": "DC水泵异常"
+              },
+              {
+                "value": "118",
+                "code": "76",
+                "name": "室内液体温度传感器结冰保护停止",
+                "stateName": "室内液体温度传感器结冰保护停止",
+                "commandName": "室内液体温度传感器结冰保护停止"
+              },
+              {
+                "value": "119",
+                "code": "77",
+                "name": "室外机防冻结保护",
+                "stateName": "室外机防冻结保护",
+                "commandName": "室外机防冻结保护"
+              },
+              {
+                "value": "12",
+                "code": "0C",
+                "name": "室外机组设定错误",
+                "stateName": "室外机组设定错误",
+                "commandName": "室外机组设定错误"
+              },
+              {
+                "value": "120",
+                "code": "78",
+                "name": "DC水泵检测水流量过低异常",
+                "stateName": "DC水泵检测水流量过低异常",
+                "commandName": "DC水泵检测水流量过低异常"
+              },
+              {
+                "value": "122",
+                "code": "7A",
+                "name": "水模块发生异常保护停机",
+                "stateName": "水模块发生异常保护停机",
+                "commandName": "水模块发生异常保护停机"
+              },
+              {
+                "value": "123",
+                "code": "7B",
+                "name": "水模块通讯异常",
+                "stateName": "水模块通讯异常",
+                "commandName": "水模块通讯异常"
+              },
+              {
+                "value": "124",
+                "code": "7C",
+                "name": "室外-室内通讯异常",
+                "stateName": "室外-室内通讯异常",
+                "commandName": "室外-室内通讯异常"
+              },
+              {
+                "value": "125",
+                "code": "7D",
+                "name": "水模块组合数量异常",
+                "stateName": "水模块组合数量异常",
+                "commandName": "水模块组合数量异常"
+              },
+              {
+                "value": "126",
+                "code": "7E",
+                "name": "水模块组合异常",
+                "stateName": "水模块组合异常",
+                "commandName": "水模块组合异常"
+              },
+              {
+                "value": "127",
+                "code": "7F",
+                "name": "水压开关异常",
+                "stateName": "水压开关异常",
+                "commandName": "水压开关异常"
+              },
+              {
+                "value": "128",
+                "code": "80",
+                "name": "室内机和LCD用户界面的H-LINK通讯失败",
+                "stateName": "室内机和LCD用户界面的H-LINK通讯失败",
+                "commandName": "室内机和LCD用户界面的H-LINK通讯失败"
+              },
+              {
+                "value": "129",
+                "code": "81",
+                "name": "水泵驱动板通讯异常",
+                "stateName": "水泵驱动板通讯异常",
+                "commandName": "水泵驱动板通讯异常"
+              },
+              {
+                "value": "13",
+                "code": "0D",
+                "name": "水温异常",
+                "stateName": "水温异常",
+                "commandName": "水温异常"
+              },
+              {
+                "value": "130",
+                "code": "82",
+                "name": "风机或压缩机驱动器异常报警",
+                "stateName": "风机或压缩机驱动器异常报警",
+                "commandName": "风机或压缩机驱动器异常报警"
+              },
+              {
+                "value": "131",
+                "code": "83",
+                "name": "蓄热控制器通信异常",
+                "stateName": "蓄热控制器通信异常",
+                "commandName": "蓄热控制器通信异常"
+              },
+              {
+                "value": "16",
+                "code": "10",
+                "name": "湿度传感器异常",
+                "stateName": "湿度传感器异常",
+                "commandName": "湿度传感器异常"
+              },
+              {
+                "value": "162",
+                "code": "A2",
+                "name": "水泵信号异常",
+                "stateName": "水泵信号异常",
+                "commandName": "水泵信号异常"
+              },
+              {
+                "value": "163",
+                "code": "A3",
+                "name": "变水流量阀异常",
+                "stateName": "变水流量阀异常",
+                "commandName": "变水流量阀异常"
+              },
+              {
+                "value": "166",
+                "code": "A6",
+                "name": "冷媒散热温度传感器异常",
+                "stateName": "冷媒散热温度传感器异常",
+                "commandName": "冷媒散热温度传感器异常"
+              },
+              {
+                "value": "167",
+                "code": "A7",
+                "name": "水泵故障异常",
+                "stateName": "水泵故障异常",
+                "commandName": "水泵故障异常"
+              },
+              {
+                "value": "168",
+                "code": "A8",
+                "name": "多管机未自动寻址异常",
+                "stateName": "多管机未自动寻址异常",
+                "commandName": "多管机未自动寻址异常"
+              },
+              {
+                "value": "169",
+                "code": "A9",
+                "name": "电子膨胀阀与室内机配对关系错误",
+                "stateName": "电子膨胀阀与室内机配对关系错误",
+                "commandName": "电子膨胀阀与室内机配对关系错误"
+              },
+              {
+                "value": "17",
+                "code": "11",
+                "name": "回风温度传感器异常",
+                "stateName": "回风温度传感器异常",
+                "commandName": "回风温度传感器异常"
+              },
+              {
+                "value": "170",
+                "code": "AA",
+                "name": "配线矫正室外环温超限",
+                "stateName": "配线矫正室外环温超限",
+                "commandName": "配线矫正室外环温超限"
+              },
+              {
+                "value": "176",
+                "code": "B0",
+                "name": "机种设置错误",
+                "stateName": "机种设置错误",
+                "commandName": "机种设置错误"
+              },
+              {
+                "value": "177",
+                "code": "B1",
+                "name": "地址、冷媒系统设定错误",
+                "stateName": "地址、冷媒系统设定错误",
+                "commandName": "地址、冷媒系统设定错误"
+              },
+              {
+                "value": "178",
+                "code": "B2",
+                "name": "eeprom异常",
+                "stateName": "eeprom异常",
+                "commandName": "eeprom异常"
+              },
+              {
+                "value": "179",
+                "code": "B3",
+                "name": "品牌不匹配、旧86线控器",
+                "stateName": "品牌不匹配、旧86线控器",
+                "commandName": "品牌不匹配、旧86线控器"
+              },
+              {
+                "value": "18",
+                "code": "12",
+                "name": "出风温度传感器异常",
+                "stateName": "出风温度传感器异常",
+                "commandName": "出风温度传感器异常"
+              },
+              {
+                "value": "181",
+                "code": "B5",
+                "name": "室内连接台数错误",
+                "stateName": "室内连接台数错误",
+                "commandName": "室内连接台数错误"
+              },
+              {
+                "value": "19",
+                "code": "13",
+                "name": "液管温度传感器异常",
+                "stateName": "液管温度传感器异常",
+                "commandName": "液管温度传感器异常"
+              },
+              {
+                "value": "193",
+                "code": "C1",
+                "name": "CH装置接线错误",
+                "stateName": "CH装置接线错误",
+                "commandName": "CH装置接线错误"
+              },
+              {
+                "value": "194",
+                "code": "C2",
+                "name": "CH装置下连接室内机台数超最大台数",
+                "stateName": "CH装置下连接室内机台数超最大台数",
+                "commandName": "CH装置下连接室内机台数超最大台数"
+              },
+              {
+                "value": "196",
+                "code": "C4",
+                "name": "CH装置下室内机连接错误",
+                "stateName": "CH装置下室内机连接错误",
+                "commandName": "CH装置下室内机连接错误"
+              },
+              {
+                "value": "2",
+                "code": "02",
+                "name": "高压开关动作",
+                "stateName": "高压开关动作",
+                "commandName": "高压开关动作"
+              },
+              {
+                "value": "20",
+                "code": "14",
+                "name": "气管温度传感器异常",
+                "stateName": "气管温度传感器异常",
+                "commandName": "气管温度传感器异常"
+              },
+              {
+                "value": "21",
+                "code": "15",
+                "name": "环境温度传感器异常",
+                "stateName": "环境温度传感器异常",
+                "commandName": "环境温度传感器异常"
+              },
+              {
+                "value": "22",
+                "code": "16",
+                "name": "远程控制温度传感器异常",
+                "stateName": "远程控制温度传感器异常",
+                "commandName": "远程控制温度传感器异常"
+              },
+              {
+                "value": "228",
+                "code": "E4",
+                "name": "电气盒冷却风扇异常",
+                "stateName": "电气盒冷却风扇异常",
+                "commandName": "电气盒冷却风扇异常"
+              },
+              {
+                "value": "23",
+                "code": "17",
+                "name": "线控器内置温度传感器异常",
+                "stateName": "线控器内置温度传感器异常",
+                "commandName": "线控器内置温度传感器异常"
+              },
+              {
+                "value": "238",
+                "code": "EE",
+                "name": "压缩机关键报警",
+                "stateName": "压缩机关键报警",
+                "commandName": "压缩机关键报警"
+              },
+              {
+                "value": "239",
+                "code": "EF",
+                "name": "水模组异常",
+                "stateName": "水模组异常",
+                "commandName": "水模组异常"
+              },
+              {
+                "value": "24",
+                "code": "18",
+                "name": "水压压力传感器异常",
+                "stateName": "水压压力传感器异常",
+                "commandName": "水压压力传感器异常"
+              },
+              {
+                "value": "25",
+                "code": "19",
+                "name": "室内风扇电机异常",
+                "stateName": "室内风扇电机异常",
+                "commandName": "室内风扇电机异常"
+              },
+              {
+                "value": "26",
+                "code": "1A",
+                "name": "室内风机控制器温度异常",
+                "stateName": "室内风机控制器温度异常",
+                "commandName": "室内风机控制器温度异常"
+              },
+              {
+                "value": "27",
+                "code": "1B",
+                "name": "室内风机控制器过电流保护",
+                "stateName": "室内风机控制器过电流保护",
+                "commandName": "室内风机控制器过电流保护"
+              },
+              {
+                "value": "28",
+                "code": "1C",
+                "name": "室内风机控制器电流传感器异常",
+                "stateName": "室内风机控制器电流传感器异常",
+                "commandName": "室内风机控制器电流传感器异常"
+              },
+              {
+                "value": "29",
+                "code": "1D",
+                "name": "室内风机控制器保护动作",
+                "stateName": "室内风机控制器保护动作",
+                "commandName": "室内风机控制器保护动作"
+              },
+              {
+                "value": "3",
+                "code": "03",
+                "name": "室内外通信故障",
+                "stateName": "室内外通信故障",
+                "commandName": "室内外通信故障"
+              },
+              {
+                "value": "30",
+                "code": "1E",
+                "name": "室内风机控制器电压异常",
+                "stateName": "室内风机控制器电压异常",
+                "commandName": "室内风机控制器电压异常"
+              },
+              {
+                "value": "32",
+                "code": "20",
+                "name": "压缩机顶部热敏电阻异常",
+                "stateName": "压缩机顶部热敏电阻异常",
+                "commandName": "压缩机顶部热敏电阻异常"
+              },
+              {
+                "value": "33",
+                "code": "21",
+                "name": "高压压力传感器异常",
+                "stateName": "高压压力传感器异常",
+                "commandName": "高压压力传感器异常"
+              },
+              {
+                "value": "34",
+                "code": "22",
+                "name": "环境温度传感器异常",
+                "stateName": "环境温度传感器异常",
+                "commandName": "环境温度传感器异常"
+              },
+              {
+                "value": "35",
+                "code": "23",
+                "name": "排气温度传感器异常",
+                "stateName": "排气温度传感器异常",
+                "commandName": "排气温度传感器异常"
+              },
+              {
+                "value": "36",
+                "code": "24",
+                "name": "室外热交液管传感器异常",
+                "stateName": "室外热交液管传感器异常",
+                "commandName": "室外热交液管传感器异常"
+              },
+              {
+                "value": "37",
+                "code": "25",
+                "name": "室外热交气管传感器异常",
+                "stateName": "室外热交气管传感器异常",
+                "commandName": "室外热交气管传感器异常"
+              },
+              {
+                "value": "38",
+                "code": "26",
+                "name": "温水温度传感器异常",
+                "stateName": "温水温度传感器异常",
+                "commandName": "温水温度传感器异常"
+              },
+              {
+                "value": "39",
+                "code": "27",
+                "name": "二重管气管出口温度传感器异常",
+                "stateName": "二重管气管出口温度传感器异常",
+                "commandName": "二重管气管出口温度传感器异常"
+              },
+              {
+                "value": "4",
+                "code": "04",
+                "name": "外机主板与变频板通讯异常",
+                "stateName": "外机主板与变频板通讯异常",
+                "commandName": "外机主板与变频板通讯异常"
+              },
+              {
+                "value": "40",
+                "code": "28",
+                "name": "散热片温度传感器异常",
+                "stateName": "散热片温度传感器异常",
+                "commandName": "散热片温度传感器异常"
+              },
+              {
+                "value": "41",
+                "code": "29",
+                "name": "低压压力传感器异常",
+                "stateName": "低压压力传感器异常",
+                "commandName": "低压压力传感器异常"
+              },
+              {
+                "value": "42",
+                "code": "2A",
+                "name": "水温传感器异常",
+                "stateName": "水温传感器异常",
+                "commandName": "水温传感器异常"
+              },
+              {
+                "value": "43",
+                "code": "2B",
+                "name": "电气盒中温度热敏电阻的异常控制",
+                "stateName": "电气盒中温度热敏电阻的异常控制",
+                "commandName": "电气盒中温度热敏电阻的异常控制"
+              },
+              {
+                "value": "48",
+                "code": "30",
+                "name": "CH装置接线错误",
+                "stateName": "CH装置接线错误",
+                "commandName": "CH装置接线错误"
+              },
+              {
+                "value": "49",
+                "code": "31",
+                "name": "室内外容量异常",
+                "stateName": "室内外容量异常",
+                "commandName": "室内外容量异常"
+              },
+              {
+                "value": "5",
+                "code": "05",
+                "name": "电压相位异常",
+                "stateName": "电压相位异常",
+                "commandName": "电压相位异常"
+              },
+              {
+                "value": "50",
+                "code": "32",
+                "name": "其他室内机通信异常",
+                "stateName": "其他室内机通信异常",
+                "commandName": "其他室内机通信异常"
+              },
+              {
+                "value": "51",
+                "code": "33",
+                "name": "选购件异常",
+                "stateName": "选购件异常",
+                "commandName": "选购件异常"
+              },
+              {
+                "value": "53",
+                "code": "35",
+                "name": "室内机地址设定错误",
+                "stateName": "室内机地址设定错误",
+                "commandName": "室内机地址设定错误"
+              },
+              {
+                "value": "54",
+                "code": "36",
+                "name": "室内机组合错误",
+                "stateName": "室内机组合错误",
+                "commandName": "室内机组合错误"
+              },
+              {
+                "value": "55",
+                "code": "37",
+                "name": "水模块台数错误",
+                "stateName": "水模块台数错误",
+                "commandName": "水模块台数错误"
+              },
+              {
+                "value": "56",
+                "code": "38",
+                "name": "室外机保护回路检出异常",
+                "stateName": "室外机保护回路检出异常",
+                "commandName": "室外机保护回路检出异常"
+              },
+              {
+                "value": "57",
+                "code": "39",
+                "name": "一定速压机电流异常",
+                "stateName": "一定速压机电流异常",
+                "commandName": "一定速压机电流异常"
+              },
+              {
+                "value": "58",
+                "code": "3A",
+                "name": "室外容量异常",
+                "stateName": "室外容量异常",
+                "commandName": "室外容量异常"
+              },
+              {
+                "value": "59",
+                "code": "3B",
+                "name": "室外机组设定错误",
+                "stateName": "室外机组设定错误",
+                "commandName": "室外机组设定错误"
+              },
+              {
+                "value": "6",
+                "code": "06",
+                "name": "变频电压异常",
+                "stateName": "变频电压异常",
+                "commandName": "变频电压异常"
+              },
+              {
+                "value": "61",
+                "code": "3D",
+                "name": "室外机组子机通信异常",
+                "stateName": "室外机组子机通信异常",
+                "commandName": "室外机组子机通信异常"
+              },
+              {
+                "value": "62",
+                "code": "3E",
+                "name": "变频器基板组合异常",
+                "stateName": "变频器基板组合异常",
+                "commandName": "变频器基板组合异常"
+              },
+              {
+                "value": "65",
+                "code": "41",
+                "name": "制冷过负荷高压异常",
+                "stateName": "制冷过负荷高压异常",
+                "commandName": "制冷过负荷高压异常"
+              },
+              {
+                "value": "66",
+                "code": "42",
+                "name": "制热过负荷低压异常",
+                "stateName": "制热过负荷低压异常",
+                "commandName": "制热过负荷低压异常"
+              },
+              {
+                "value": "67",
+                "code": "43",
+                "name": "压比过低异常",
+                "stateName": "压比过低异常",
+                "commandName": "压比过低异常"
+              },
+              {
+                "value": "68",
+                "code": "44",
+                "name": "低压过高异常",
+                "stateName": "低压过高异常",
+                "commandName": "低压过高异常"
+              },
+              {
+                "value": "69",
+                "code": "45",
+                "name": "高压过高异常",
+                "stateName": "高压过高异常",
+                "commandName": "高压过高异常"
+              },
+              {
+                "value": "7",
+                "code": "07",
+                "name": "排气过热度过低",
+                "stateName": "排气过热度过低",
+                "commandName": "排气过热度过低"
+              },
+              {
+                "value": "70",
+                "code": "46",
+                "name": "高压压力低下异常",
+                "stateName": "高压压力低下异常",
+                "commandName": "高压压力低下异常"
+              },
+              {
+                "value": "71",
+                "code": "47",
+                "name": "低压过低异常",
+                "stateName": "低压过低异常",
+                "commandName": "低压过低异常"
+              },
+              {
+                "value": "72",
+                "code": "48",
+                "name": "过负荷运行时保护装置动作",
+                "stateName": "过负荷运行时保护装置动作",
+                "commandName": "过负荷运行时保护装置动作"
+              },
+              {
+                "value": "8",
+                "code": "08",
+                "name": "排气温度过高异常",
+                "stateName": "排气温度过高异常",
+                "commandName": "排气温度过高异常"
+              },
+              {
+                "value": "81",
+                "code": "51",
+                "name": "变频器电流传感器异常",
+                "stateName": "变频器电流传感器异常",
+                "commandName": "变频器电流传感器异常"
+              },
+              {
+                "value": "83",
+                "code": "53",
+                "name": "变频器控制信号错误",
+                "stateName": "变频器控制信号错误",
+                "commandName": "变频器控制信号错误"
+              },
+              {
+                "value": "84",
+                "code": "54",
+                "name": "变频器散热片温度过高",
+                "stateName": "变频器散热片温度过高",
+                "commandName": "变频器散热片温度过高"
+              },
+              {
+                "value": "85",
+                "code": "55",
+                "name": "变频器不动作",
+                "stateName": "变频器不动作",
+                "commandName": "变频器不动作"
+              },
+              {
+                "value": "87",
+                "code": "57",
+                "name": "室外风机异常",
+                "stateName": "室外风机异常",
+                "commandName": "室外风机异常"
+              },
+              {
+                "value": "89",
+                "code": "59",
+                "name": "AC斩波器保护动作",
+                "stateName": "AC斩波器保护动作",
+                "commandName": "AC斩波器保护动作"
+              },
+              {
+                "value": "9",
+                "code": "09",
+                "name": "室外风机保护装置动作",
+                "stateName": "室外风机保护装置动作",
+                "commandName": "室外风机保护装置动作"
+              },
+              {
+                "value": "90",
+                "code": "5A",
+                "name": "风扇控制保护动作",
+                "stateName": "风扇控制保护动作",
+                "commandName": "风扇控制保护动作"
+              },
+              {
+                "value": "91",
+                "code": "5B",
+                "name": "风扇控制器过电流异常",
+                "stateName": "风扇控制器过电流异常",
+                "commandName": "风扇控制器过电流异常"
+              },
+              {
+                "value": "92",
+                "code": "5C",
+                "name": "风扇控制器电流检出回路异常",
+                "stateName": "风扇控制器电流检出回路异常",
+                "commandName": "风扇控制器电流检出回路异常"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "Fault.CentralAC",
+            "name": "中央空调故障",
+            "type": "3",
+            "attribute": "Fault",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.FilterStatus",
+        "name": "滤网状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "filterStatus",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "NoNeedClean",
+                "name": "不需要清洗",
+                "stateName": "不需要清洗",
+                "commandName": "不需要清洗"
+              },
+              {
+                "value": "1",
+                "code": "NeedClean",
+                "name": "需要清洗",
+                "stateName": "需要清洗",
+                "commandName": "需要清洗"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "filterStatus",
+            "name": "滤网状态",
+            "type": "1",
+            "attribute": "filterStatus",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.WetFilmStatus",
+        "name": "湿膜状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "wetFilmStatus",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "NoNeedReplace",
+                "name": "不需要更换",
+                "stateName": "不需要更换",
+                "commandName": "不需要更换"
+              },
+              {
+                "value": "1",
+                "code": "NeedReplace",
+                "name": "需要更换",
+                "stateName": "需要更换",
+                "commandName": "需要更换"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "wetFilmStatus",
+            "name": "湿膜状态",
+            "type": "1",
+            "attribute": "wetFilmStatus",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.CoreBodyStatus",
+        "name": "芯体状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "coreBodyStatus",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "NoNeedReplace",
+                "name": "不需要更换",
+                "stateName": "不需要更换",
+                "commandName": "不需要更换"
+              },
+              {
+                "value": "1",
+                "code": "NeedReplace",
+                "name": "需要更换",
+                "stateName": "需要更换",
+                "commandName": "需要更换"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "coreBodyStatus",
+            "name": "芯体状态",
+            "type": "1",
+            "attribute": "coreBodyStatus",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.EfficientVentilationFilterStatus",
+        "name": "新风高效滤网状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "efficientVentilationFilterStatus",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "NoNeedReplace",
+                "name": "不需要更换",
+                "stateName": "不需要更换",
+                "commandName": "不需要更换"
+              },
+              {
+                "value": "1",
+                "code": "NeedReplace",
+                "name": "需要更换",
+                "stateName": "需要更换",
+                "commandName": "需要更换"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "efficientVentilationFilterStatus",
+            "name": "新风高效滤网状态",
+            "type": "1",
+            "attribute": "efficientVentilationFilterStatus",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.ReturnAirPrimaryFilterStatus",
+        "name": "回风粗效滤网状态",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "returnAirPrimaryFilterStatus",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "NoNeedReplace",
+                "name": "不需要更换",
+                "stateName": "不需要更换",
+                "commandName": "不需要更换"
+              },
+              {
+                "value": "1",
+                "code": "NeedReplace",
+                "name": "需要更换",
+                "stateName": "需要更换",
+                "commandName": "需要更换"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "returnAirPrimaryFilterStatus",
+            "name": "回风粗效滤网状态",
+            "type": "1",
+            "attribute": "returnAirPrimaryFilterStatus",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.FilterResetSwitch",
+        "name": "滤网复位",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.setFilterResetSwitch",
+          "params": [
+            {
+              "attribute": "filterResetSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "filterResetSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "filterResetSwitch",
+            "name": "过滤网复位开关",
+            "type": "1",
+            "attribute": "filterResetSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.Fault.CentralAC",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "Fault.CentralAC",
+            "code": "Fault.CentralAC"
+          },
+          {
+            "attribute": "faultStatus",
+            "code": "faultStatus"
+          }
+        ],
+        "name": "故障",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "Fault.CentralAC",
+            "value": [
+              {
+                "code": "E001",
+                "value": "1",
+                "stateName": "室内机通讯故障",
+                "commandName": "E0001",
+                "name": "E00001"
+              },
+              {
+                "code": "E02",
+                "value": "2",
+                "stateName": "温度传感器故障",
+                "commandName": "E02",
+                "name": "E02"
+              },
+              {
+                "code": "F01",
+                "value": "3",
+                "stateName": "压缩机过载保护",
+                "commandName": "F01",
+                "name": "F01"
+              }
+            ],
+            "suffix": "",
+            "type": "4"
+          },
+          {
+            "code": "faultStatus",
+            "value": [
+              {
+                "code": "Normal",
+                "value": "0",
+                "stateName": "正常",
+                "commandName": "正常",
+                "name": "正常"
+              },
+              {
+                "code": "Fault",
+                "value": "1",
+                "stateName": "故障",
+                "commandName": "故障",
+                "name": "故障"
+              }
+            ],
+            "suffix": "",
+            "type": "3"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.CloudTimer",
+        "name": "云定时",
+        "desc": "",
+        "displayable": true,
+        "attributes": [],
+        "states": []
+      },
+      {
+        "code": "connector.device.function.Fault",
+        "name": "故障",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "fault",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Normal",
+                "name": "正常",
+                "stateName": "正常",
+                "commandName": "正常"
+              },
+              {
+                "value": "1",
+                "code": "Fault",
+                "name": "故障",
+                "stateName": "故障",
+                "commandName": "故障"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "fault",
+            "name": "故障",
+            "type": "3",
+            "attribute": "fault",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.HumidityControl",
+        "name": "湿度",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.setHumidity",
+          "params": [
+            {
+              "attribute": "setHumidity",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "setHumidity",
+            "type": "1",
+            "suffix": "%",
+            "step": "",
+            "value": "[35,90]"
+          }
+        ],
+        "states": [
+          {
+            "code": "setHumidity",
+            "name": "设定湿度",
+            "type": "1",
+            "attribute": "setHumidity",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.LeftRightWindAngle.Hitachi1",
+        "name": "左右风",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetLeftRightWindAngle",
+          "params": [
+            {
+              "attribute": "leftRightWindAngle",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "leftRightWindAngle",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Auto",
+                "name": "自动",
+                "stateName": "自动",
+                "commandName": "自动"
+              },
+              {
+                "value": "1",
+                "code": "SweapAngle1",
+                "name": "角度1",
+                "stateName": "角度1",
+                "commandName": "角度1"
+              },
+              {
+                "value": "2",
+                "code": "SweapAngle2",
+                "name": "角度2",
+                "stateName": "角度2",
+                "commandName": "角度2"
+              },
+              {
+                "value": "3",
+                "code": "SweapAngle3",
+                "name": "角度3",
+                "stateName": "角度3",
+                "commandName": "角度3"
+              },
+              {
+                "value": "4",
+                "code": "SweapAngle4",
+                "name": "角度4",
+                "stateName": "角度4",
+                "commandName": "角度4"
+              },
+              {
+                "value": "5",
+                "code": "SweapAngle5",
+                "name": "角度5",
+                "stateName": "角度5",
+                "commandName": "角度5"
+              },
+              {
+                "value": "6",
+                "code": "SweapAngle6",
+                "name": "角度6",
+                "stateName": "角度6",
+                "commandName": "角度6"
+              },
+              {
+                "value": "7",
+                "code": "SweapAngle7",
+                "name": "角度7",
+                "stateName": "角度7",
+                "commandName": "角度7"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "leftRightWindAngle",
+            "name": "左右风角度",
+            "type": "1",
+            "attribute": "leftRightWindAngle",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.UpDownWind.Direction.Hitachi1",
+        "name": "上下风",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetWindThrottle",
+          "params": [
+            {
+              "attribute": "windThrottle",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "windThrottle",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Auto",
+                "name": "自动",
+                "stateName": "自动",
+                "commandName": "自动"
+              },
+              {
+                "value": "1",
+                "code": "SweapAngle1",
+                "name": "角度1",
+                "stateName": "角度1",
+                "commandName": "角度1"
+              },
+              {
+                "value": "2",
+                "code": "SweapAngle2",
+                "name": "角度2",
+                "stateName": "角度2",
+                "commandName": "角度2"
+              },
+              {
+                "value": "3",
+                "code": "SweapAngle3",
+                "name": "角度3",
+                "stateName": "角度3",
+                "commandName": "角度3"
+              },
+              {
+                "value": "4",
+                "code": "SweapAngle4",
+                "name": "角度4",
+                "stateName": "角度4",
+                "commandName": "角度4"
+              },
+              {
+                "value": "5",
+                "code": "SweapAngle5",
+                "name": "角度5",
+                "stateName": "角度5",
+                "commandName": "角度5"
+              },
+              {
+                "value": "6",
+                "code": "SweapAngle6",
+                "name": "角度6",
+                "stateName": "角度6",
+                "commandName": "角度6"
+              },
+              {
+                "value": "7",
+                "code": "SweapAngle7",
+                "name": "角度7",
+                "stateName": "角度7",
+                "commandName": "角度7"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "windThrottle",
+            "name": "风门",
+            "type": "1",
+            "attribute": "windThrottle",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.3DWindSwitch",
+        "name": "3D送风",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.3DWindSwitch",
+          "params": [
+            {
+              "attribute": "3DWindSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "3DWindSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "3DWindSwitch",
+            "name": "3D送风开关",
+            "type": "1",
+            "attribute": "3DWindSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PowerSavingSwitch",
+        "name": "节能",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.PowerSavingSwitch",
+          "params": [
+            {
+              "attribute": "powerSavingSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "powerSavingSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "powerSavingSwitch",
+            "name": "节能模式开关",
+            "type": "1",
+            "attribute": "powerSavingSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.Mute",
+        "name": "静音",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetMute",
+          "params": [
+            {
+              "attribute": "mute",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "mute",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "mute",
+            "name": "静音",
+            "type": "1",
+            "attribute": "mute",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.SleepModeSwitch",
+        "name": "睡眠",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SleepModeSwitch",
+          "params": [
+            {
+              "attribute": "sleepModeSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "sleepModeSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "sleepModeSwitch",
+            "name": "睡眠开关",
+            "type": "1",
+            "attribute": "sleepModeSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.HealthModeSwitch",
+        "name": "健康开关",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.HealthModeSwitch",
+          "params": [
+            {
+              "attribute": "healthModeSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "healthModeSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "healthModeSwitch",
+            "name": "健康开关",
+            "type": "1",
+            "attribute": "healthModeSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.NatrueWind",
+        "name": "自然风",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetNatrueWind",
+          "params": [
+            {
+              "attribute": "natrueWind",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "natrueWind",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "natrueWind",
+            "name": "自然风",
+            "type": "1",
+            "attribute": "natrueWind",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.CloudSleepSwitch",
+        "name": "云睡眠",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetCloudSleepSwitch",
+          "params": [
+            {
+              "attribute": "cloudSleepSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "cloudSleepSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "cloudSleepSwitch",
+            "name": "云睡眠",
+            "type": "1",
+            "attribute": "cloudSleepSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.DryAntiGermSwitch",
+        "name": "干燥抗菌",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetDryAntiGermSwitch",
+          "params": [
+            {
+              "attribute": "dryAntiGermSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "dryAntiGermSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "dryAntiGermSwitch",
+            "name": "干燥抗菌",
+            "type": "1",
+            "attribute": "dryAntiGermSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.SmartDefrostSwitch",
+        "name": "智能除霜",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetSmartDefrostSwitch",
+          "params": [
+            {
+              "attribute": "smartDefrostSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "smartDefrostSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "smartDefrostSwitch",
+            "name": "智能除霜",
+            "type": "1",
+            "attribute": "smartDefrostSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PreheatSwitch",
+        "name": "预热功能",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetPreheatSwitch",
+          "params": [
+            {
+              "attribute": "preheatSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "preheatSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "preheatSwitch",
+            "name": "预热功能",
+            "type": "1",
+            "attribute": "preheatSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.ClearSwitch",
+        "name": "自清洁",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.ClearSwitch",
+          "params": [
+            {
+              "attribute": "clearSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "clearSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "clearSwitch",
+            "name": "清洁开关",
+            "type": "1",
+            "attribute": "clearSwitch",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.ModeConflict",
+        "name": "模式冲突",
+        "desc": "",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "modeConflict",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "无冲突",
+                "stateName": "无冲突",
+                "commandName": "无冲突"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "模式冲突",
+                "stateName": "模式冲突",
+                "commandName": "模式冲突"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "modeConflict",
+            "name": "模式冲突",
+            "type": "1",
+            "attribute": "modeConflict",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.Humidity",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "humidity",
+            "code": "humidity"
+          }
+        ],
+        "name": "室内湿度",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "humidity",
+            "value": "[0,100]",
+            "suffix": "%",
+            "type": "2"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.AirPM25",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "pm25",
+            "code": "pm25"
+          }
+        ],
+        "name": "室内PM2.5",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "pm25",
+            "value": "[0,999]",
+            "suffix": "μg/m³",
+            "type": "2"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.AirTVOC",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "tvoc",
+            "code": "tvoc"
+          }
+        ],
+        "name": "室内TVOC",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "tvoc",
+            "value": "[0,10]",
+            "suffix": "级",
+            "type": "2"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.AirCO2",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "co2",
+            "code": "co2"
+          }
+        ],
+        "name": "CO2",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "co2",
+            "value": "[0,5000]",
+            "suffix": "ppm",
+            "type": "2"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PowerTimer.rt",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.TimerStart.rt",
+          "params": [
+            {
+              "optional": "1",
+              "attribute": "timerAction"
+            },
+            {
+              "optional": "1",
+              "attribute": "remainTime"
+            }
+          ]
+        },
+        "states": [
+          {
+            "attribute": "timerAction",
+            "code": "timerAction"
+          },
+          {
+            "attribute": "remainTime",
+            "code": "remainTime"
+          }
+        ],
+        "name": "定时",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "timerAction",
+            "value": [
+              {
+                "code": "TimerOff",
+                "value": "0",
+                "stateName": "定时关",
+                "commandName": "定时关",
+                "name": "定时关"
+              },
+              {
+                "code": "TimerOn",
+                "value": "1",
+                "stateName": "定时开",
+                "commandName": "定时开",
+                "name": "定时开"
+              }
+            ],
+            "suffix": "",
+            "type": "3"
+          },
+          {
+            "code": "remainTime",
+            "value": "[0.5,24]",
+            "suffix": "小时",
+            "type": "2"
+          }
+        ]
+      },
+      {
+        "action": {
+          "command": "connector.device.command.SetSenseSwitch",
+          "params": [
+            {
+              "optional": "1",
+              "attribute": "senseSwitch"
+            }
+          ]
+        },
+        "states": [
+          {
+            "attribute": "senseSwitch",
+            "code": "senseSwitch"
+          }
+        ],
+        "code": "connector.device.function.SenseSwitch",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "senseSwitch",
+            "value": [
+              {
+                "code": "Off",
+                "value": "0",
+                "stateName": "已关闭",
+                "commandName": "关闭",
+                "name": "关闭"
+              },
+              {
+                "code": "On",
+                "value": "1",
+                "stateName": "已打开",
+                "commandName": "打开",
+                "name": "开启"
+              }
+            ],
+            "suffix": "",
+            "type": "3"
+          }
+        ],
+        "name": "人感管家",
+        "desc": ""
+      },
+      {
+        "action": {
+          "command": "connector.device.command.SetWindFollow",
+          "params": [
+            {
+              "optional": "1",
+              "attribute": "windFollow"
+            }
+          ]
+        },
+        "states": [
+          {
+            "attribute": "windFollow",
+            "code": "windFollow"
+          }
+        ],
+        "code": "connector.device.function.WindFollow",
+        "displayable": true,
+        "attributes": [
+          {
+            "code": "windFollow",
+            "value": [
+              {
+                "code": "Off",
+                "value": "0",
+                "stateName": "已关闭",
+                "commandName": "关闭",
+                "name": "关闭"
+              },
+              {
+                "code": "WindBlowPerson",
+                "value": "1",
+                "stateName": "风吹人",
+                "commandName": "风吹人",
+                "name": "风吹人"
+              },
+              {
+                "code": "WindAvoidPerson",
+                "value": "2",
+                "stateName": "风避人",
+                "commandName": "风避人",
+                "name": "风避人"
+              }
+            ],
+            "suffix": "",
+            "type": "4"
+          }
+        ],
+        "name": "风向跟随",
+        "desc": ""
+      },
+      {
+        "code": "connector.device.function.SenseState",
+        "displayable": true,
+        "states": [
+          {
+            "attribute": "senseState",
+            "code": "senseState"
+          }
+        ],
+        "name": "人感状态",
+        "desc": "",
+        "attributes": [
+          {
+            "code": "senseState",
+            "value": [
+              {
+                "code": "Normal",
+                "value": "1",
+                "stateName": "正常",
+                "commandName": "正常",
+                "name": "正常"
+              },
+              {
+                "code": "PersonPresent",
+                "value": "2",
+                "stateName": "有人",
+                "commandName": "有人",
+                "name": "有人"
+              }
+            ],
+            "suffix": "",
+            "type": "4"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.KeyLock",
+        "name": "按键操作锁定",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetKeyLock",
+          "params": [
+            {
+              "attribute": "keyLock",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "keyLock",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "keyLock",
+            "name": "按键操作锁定",
+            "type": "1",
+            "attribute": "keyLock",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.BackLightBrightness",
+        "name": "背光亮度调节",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetBackLightBrightness",
+          "params": [
+            {
+              "attribute": "backLightBrightness",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "backLightBrightness",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Level0",
+                "name": "关闭",
+                "stateName": "关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "Level1",
+                "name": "1档",
+                "stateName": "1档",
+                "commandName": "1档"
+              },
+              {
+                "value": "2",
+                "code": "Level2",
+                "name": "2档",
+                "stateName": "2档",
+                "commandName": "2档"
+              },
+              {
+                "value": "3",
+                "code": "Level3",
+                "name": "3档",
+                "stateName": "3档",
+                "commandName": "3档"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "backLightBrightness",
+            "name": "背光亮度",
+            "type": "1",
+            "attribute": "backLightBrightness",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PilotLightBrightness",
+        "name": "运行指示灯亮度调节",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetPilotLightBrightness",
+          "params": [
+            {
+              "attribute": "pilotLightBrightness",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "pilotLightBrightness",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Level0",
+                "name": "关闭",
+                "stateName": "关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "Level1",
+                "name": "1档",
+                "stateName": "1档",
+                "commandName": "1档"
+              },
+              {
+                "value": "2",
+                "code": "Level2",
+                "name": "2档",
+                "stateName": "2档",
+                "commandName": "2档"
+              },
+              {
+                "value": "3",
+                "code": "Level3",
+                "name": "3档",
+                "stateName": "3档",
+                "commandName": "3档"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "pilotLightBrightness",
+            "name": "运行指示灯亮度",
+            "type": "1",
+            "attribute": "pilotLightBrightness",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.ScreenOffStartTime",
+        "name": "自动熄屏时间",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetScreenOffStartTime",
+          "params": [
+            {
+              "attribute": "screenTime",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "screenTime",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Seconds15",
+                "name": "15s",
+                "stateName": "15s",
+                "commandName": "15s"
+              },
+              {
+                "value": "1",
+                "code": "Seconds30",
+                "name": "30s",
+                "stateName": "30s",
+                "commandName": "30s"
+              },
+              {
+                "value": "2",
+                "code": "Seconds60",
+                "name": "60s",
+                "stateName": "60s",
+                "commandName": "60s"
+              },
+              {
+                "value": "3",
+                "code": "AlwaysOn",
+                "name": "常亮",
+                "stateName": "常亮",
+                "commandName": "常亮"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "screenTime",
+            "name": "自动熄屏时间",
+            "type": "1",
+            "attribute": "screenTime",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.BrightnessControl",
+        "name": "屏幕亮度",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetBrightnessControl",
+          "params": [
+            {
+              "attribute": "airQualityBrightness_3Gear",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "airQualityBrightness_3Gear",
+            "type": "4",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Low",
+                "name": "低",
+                "stateName": "低",
+                "commandName": "低"
+              },
+              {
+                "value": "1",
+                "code": "Medium",
+                "name": "中",
+                "stateName": "中",
+                "commandName": "中"
+              },
+              {
+                "value": "2",
+                "code": "High",
+                "name": "高",
+                "stateName": "高",
+                "commandName": "高"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "screenBright",
+            "name": "屏幕亮度",
+            "type": "1",
+            "attribute": "airQualityBrightness_3Gear",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.DoNotDisturbMode",
+        "name": "勿扰模式",
+        "desc": "开启勿扰模式后，指示灯关闭",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetDoNotDisturbMode",
+          "params": [
+            {
+              "attribute": "quietHours",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "doNotDisturbMode",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "打开",
+                "stateName": "打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "doNotDisturbMode",
+            "name": "勿扰模式",
+            "type": "1",
+            "attribute": "doNotDisturbMode",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.PilotLightAutoSwitch",
+        "name": "运行指示灯自动",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetPilotLightAuto",
+          "params": [
+            {
+              "attribute": "pilotLightAuto",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "pilotLightAuto",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "pilotLightAuto",
+            "name": "运行指示灯自动",
+            "type": "1",
+            "attribute": "pilotLightAuto",
+            "isSteady": "1"
+          }
+        ]
+      },
+      {
+        "code": "connector.device.function.TouchSoundSwitch",
+        "name": "触控音",
+        "desc": "",
+        "displayable": true,
+        "action": {
+          "command": "connector.device.command.SetTouchSoundSwitch",
+          "params": [
+            {
+              "attribute": "touchSoundSwitch",
+              "optional": "1"
+            }
+          ]
+        },
+        "attributes": [
+          {
+            "code": "touchSoundSwitch",
+            "type": "3",
+            "suffix": "",
+            "step": "",
+            "value": [
+              {
+                "value": "0",
+                "code": "Off",
+                "name": "关闭",
+                "stateName": "已关闭",
+                "commandName": "关闭"
+              },
+              {
+                "value": "1",
+                "code": "On",
+                "name": "开启",
+                "stateName": "已打开",
+                "commandName": "打开"
+              }
+            ]
+          }
+        ],
+        "states": [
+          {
+            "code": "touchSoundSwitch",
+            "name": "触控音",
+            "type": "1",
+            "attribute": "touchSoundSwitch",
+            "isSteady": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "deviceControlView": {
+    "pageCode": "b8e69884-47ee-4229-a8c5-f4dab386557c",
+    "title": "约克空气管家",
+    "briefIntro": "约克空气盒子",
+    "backgroundImage": {
+      "devicePowerOffPicUrl": "https://img-download-iot.hismarttv.com/display/resource/1692098575651_FqrBGl7m.png",
+      "devicePowerOnPicUrl": "https://img-download-iot.hismarttv.com/display/resource/1692098571325_8dLjCQDP.jpg",
+      "deviceOffLinePicUrl": "https://img-download-iot.hismarttv.com/display/resource/1692098579747_11Th7bhB.png"
+    },
+    "backgroundColor": {
+      "devicePowerOffColor": "#7A7B8F",
+      "devicePowerOnColor": "#85B7D4",
+      "deviceOffLineColor": "#7A7B8F"
+    },
+    "columns": [
+      {
+        "index": 1,
+        "id": 108,
+        "title": "消息栏目",
+        "briefIntro": "消息栏目",
+        "columnType": 2,
+        "templateId": "5701",
+        "subColumns": [],
+        "tiles": [
+          {
+            "index": 1,
+            "id": 354,
+            "typeCode": 1,
+            "showInfo": {
+              "title": "在线",
+              "briefIntro": "在线",
+              "defaultPicUrl": "",
+              "highLightPicUrl": "",
+              "disablePicUrl": "",
+              "showState": ""
+            },
+            "actionInfo": {
+              "jumpLinkUrl": "",
+              "categoryCode": "connector.device.type.VRVWifiWireController",
+              "modelFunction": "connector.device.function.Online",
+              "modeFunction": "",
+              "modelCombFunction": "",
+              "tvFunction": "",
+              "sceneCode": ""
+            },
+            "subTiles": []
+          },
+          {
+            "index": 2,
+            "id": 355,
+            "typeCode": 6,
+            "showInfo": {
+              "title": "过滤网复位",
+              "briefIntro": "过滤网复位",
+              "defaultPicUrl": "",
+              "highLightPicUrl": "",
+              "disablePicUrl": "",
+              "showState": ""
+            },
+            "actionInfo": {
+              "jumpLinkUrl": "",
+              "categoryCode": "connector.device.type.VRVWifiWireController",
+              "modelFunction": "",
+              "modeFunction": "",
+              "modelCombFunction": "[{\"function\":\"connector.device.function.FilterResetSwitch\",\"subFunction\":\"filterResetSwitch\"}]",
+              "tvFunction": "",
+              "sceneCode": ""
+            },
+            "subTiles": []
+          },
+          {
+            "index": 3,
+            "id": 356,
+            "typeCode": 6,
+            "showInfo": {
+              "title": "中央空调故障",
+              "briefIntro": "中央空调故障",
+              "defaultPicUrl": "",
+              "highLightPicUrl": "",
+              "disablePicUrl": "",
+              "showState": ""
+            },
+            "actionInfo": {
+              "jumpLinkUrl": "",
+              "categoryCode": "connector.device.type.VRVWifiWireController",
+              "modelFunction": "",
+              "modeFunction": "",
+              "modelCombFunction": "[{\"function\":\"connector.device.function.Fault.CentralAC\",\"subFunction\":\"Fault.CentralAC\"}]",
+              "tvFunction": "",
+              "sceneCode": ""
+            },
+            "subTiles": []
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "id": 109,
+        "title": "顶部拟物图",
+        "briefIntro": "顶部拟物图",
+        "columnType": 1,
+        "templateId": "5702",
+        "subColumns": [],
+        "tiles": []
+      },
+      {
+        "index": 3,
+        "id": 110,
+        "title": "设备状态栏",
+        "briefIntro": "设备状态栏\n",
+        "columnType": 1,
+        "templateId": "5703",
+        "subColumns": [],
+        "tiles": []
+      },
+      {
+        "index": 4,
+        "id": 111,
+        "title": "空气盒子设置",
+        "briefIntro": "空气盒子首页设置栏目",
+        "columnType": 1,
+        "templateId": "7130-york",
+        "subColumns": [],
+        "tiles": []
+      }
+    ]
+  },
+  "resourceFileList": [
+    {
+      "sceneCode": "VRVWifiWireTopPic",
+      "resourceList": [
+        {
+          "resourceCode": "appearance,powerStatus",
+          "resourceValue": "1,1",
+          "resourceType": 1,
+          "resourceUrlList": ["/air_box.png"]
+        },
+        {
+          "resourceCode": "appearance,powerStatus",
+          "resourceValue": "1,0",
+          "resourceType": 1,
+          "resourceUrlList": ["/air_box.png"]
+        }
+      ]
+    }
+  ],
+  "currentHome": {
+    "homeId": "273929",
+    "homeName": "我的家",
+    "homeDesc": "{\"longitude\":\"120.518082\",\"latitude\":\"36.195629\"}",
+    "role": 1,
+    "memberList": [
+      {
+        "nickname": "卡A1234",
+        "customerId": "1550000267",
+        "role": 1,
+        "avatar": "https://hitvsit.oss-cn-hangzhou.aliyuncs.com/9-0-2NIze3DCU25MLPouU2dCgnqx6Pm?Expires=4832966478&OSSAccessKeyId=LTAI5tNv4zEY1BW4GshuF6n5&Signature=U1HfTTCOAYA4h5hmXXi5Z1sRoVg%3D"
+      },
+      {
+        "nickname": "George",
+        "customerId": "1517198482",
+        "role": 0,
+        "avatar": "https://download-auth.hismarttv.com/acc/UserProfilePicture/9000004245505.jpg"
+      }
+    ],
+    "roomList": [
+      {
+        "homeId": "273929",
+        "roomId": "584968",
+        "roomName": "客厅",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584969",
+        "roomName": "卧室",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584970",
+        "roomName": "厨房",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584971",
+        "roomName": "卫生间",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584972",
+        "roomName": "书房",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584973",
+        "roomName": "门厅",
+        "roomDesc": null
+      },
+      {
+        "homeId": "273929",
+        "roomId": "584974",
+        "roomName": "阳台",
+        "roomDesc": null
+      }
+    ],
+    "homeLocation": {
+      "district": "崂山区",
+      "province": "山东省",
+      "city": "青岛市",
+      "address": "山东省青岛市崂山区松岭路靠近海信研究发展中心"
+    }
+  },
+  "weather": {
+    "humidity": "47",
+    "pm2p5": "37",
+    "aqi": "62",
+    "conditionId": "85",
+    "tip": "今天有雨，天冷了，该加衣服了！",
+    "temp": "11"
+  },
+  "devicesList": [
+    {
+      "partner": {
+        "id": "1001"
+      },
+      "deviceId": "86100c00fffe002000002403e43bc9000416:1kk0720hzn0000123450416",
+      "serialNumber": "424245234",
+      "nickname": "智能空调",
+      "homeId": "00--11",
+      "categoryCode": "connector.device.type.aircondition",
+      "product": {
+        "smallIcon": "",
+        "code": "1B000000575"
+      }
+    },
+    {
+      "partner": {
+        "id": "1002"
+      },
+      "deviceId": "86100c00fffe002000002403e43bc9000416:1kk0720hzn0000123450416",
+      "serialNumber": "424245234",
+      "nickname": "智能空调",
+      "homeId": "00--11",
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "smallIcon": "",
+        "code": "1B000000564"
+      }
+    },
+    {
+      "partner": {
+        "id": "1003"
+      },
+      "deviceId": "86100c00fffe002000002403e43bc9000416:1kk0720hzn0000123450416",
+      "serialNumber": "424245234",
+      "nickname": "智能空调",
+      "homeId": "00--11",
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "smallIcon": "",
+        "code": "1B000000564"
+      }
+    },
+    {
+      "partner": {
+        "id": "1005"
+      },
+      "deviceId": "86100c00fffe002000002403e43bc9000416:1kk0720hzn0000123450416",
+      "serialNumber": "424245234",
+      "nickname": "智能空调",
+      "homeId": "00--11",
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "smallIcon": "",
+        "code": "1B000000564"
+      }
+    },
+    {
+      "partner": {
+        "id": "1001"
+      },
+      "deviceId": "86100c00fffe002000002403e43bc9000416:1kk0720hzn0000123450416",
+      "serialNumber": "424245234",
+      "nickname": "智能空调",
+      "homeId": "00--11",
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "smallIcon": "",
+        "code": "1B000000564"
+      }
+    },
+    {
+      "partner": {
+        "id": "1302"
+      },
+      "deviceId": "T6128000007F6Z0:central-00-12",
+      "serialNumber": "central-00-12",
+      "comModuleId": "T6128000007F6Z0",
+      "nickname": "2034Q0012",
+      "connectionType": "wifi",
+      "homeId": "279507",
+      "categoryCode": "connector.device.type.VRVWifiWireController",
+      "product": {
+        "code": "Default",
+        "name": "中央空调内机",
+        "featureCode": "Default",
+        "smallIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692955847112_soiBrgoZ.png",
+        "largeIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102572201_XEaGPj23.png"
+      },
+      "bindStatus": "0",
+      "bindDate": 1698144534000,
+      "infraredCodeId": "",
+      "gatewayName": "",
+      "deviceInfo": {
+        "hwVersion": "L1594.6.02.01.00",
+        "swVersion": "11"
+      }
+    },
+    {
+      "partner": {
+        "id": "1302"
+      },
+      "deviceId": "T6128000007F6Z0:central-00-12",
+      "serialNumber": "central-00-12",
+      "comModuleId": "T6128000007F6Z0",
+      "nickname": "2034Q0012",
+      "connectionType": "wifi",
+      "homeId": "279507",
+      "categoryCode": "connector.device.type.aircondition1.central",
+      "product": {
+        "code": "Default",
+        "name": "中央空调内机",
+        "featureCode": "Default",
+        "smallIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692955847112_soiBrgoZ.png",
+        "largeIcon": "https://img-download-iot.hismarttv.com/epgdata/hiaiot/1692102572201_XEaGPj23.png"
+      },
+      "bindStatus": "0",
+      "bindDate": 1698144534000,
+      "infraredCodeId": "",
+      "gatewayName": "",
+      "deviceInfo": {
+        "hwVersion": "L1594.6.02.01.00",
+        "swVersion": "11"
+      }
+    }
+  ]
+}

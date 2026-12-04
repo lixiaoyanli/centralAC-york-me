@@ -1,0 +1,68 @@
+[COMMON]
+#编程语言，取值范围：Java，C++，Python，Go，JS，LUA。请填写正确，注意大小写
+LANGUAGE=JS
+#除编程语言外的静态代码检查语言。如果需要进行多种语言的静态代码检查，可填写该字段。没有则不填
+CODECHECK_LANGUAGE2=
+#除编程语言外的静态代码检查语言。如果需要进行多种语言的静态代码检查，可填写该字段。没有则不填
+CODECHECK_LANGUAGE3=
+#jdk版本。Java语言需要提供，取值范围：1.6,1.7,1.8
+JDK=
+#邮件通知列表。多个收件人以英文逗号分隔，例如：xxxx@hisense.com,yyyy@hisense.com
+EMAIL_LIST=
+#版本号【必填】。用于获取生成rpm包的版本号以及docker镜像的版本号,格式：1.0.0.0
+VERSION=
+#获取版本号的shell脚本【VERSION字段不填时必填本字段】。用于获取生成rpm包的版本号以及docker镜像的版本号,当VERSION字段没有配置时调用该脚本，格式：1.0.0.0。该脚本填写相对路径是基于网元根目录的相对路径
+VERSION_SHELL=
+
+[BUILD]
+#编译打包的【shell】脚本，执行后产出软件包，基于网元根目录的相对路径，脚本后面不带参数，例如：path/build.sh。没有则不配置。如果编译脚本后面需要带参数，自行处理。
+BUILD_SHELL=scripts/build_tar
+#产出RPM格式软件包的前缀（.spec文件中的Name值）,多个以英文逗号分隔。请务必确保产出物带有版本号。注：完整的名称遵循规范：HITV_$网元名-$版本号-xxx.rpm，例如：HITV_aaa,HITV_bbb
+RPM_PREFIX=
+#产出非RPM格式软件包的相对路径+包名，多个以英文逗号分隔。请务必确保产出物带有版本号。相对路径是基于网元根目录的相对路径。例如：package_path/HITV_aaa.tar.gz
+PACKAGE_PREFIX=centralAC-york_,centralAC-york_res
+
+[CHECK]
+#是否需要执行静态代码检查。0：不执行，1：执行
+CHECK_FLAG=1
+#静态代码检查的代码相对路径。相对路径是基于网元根目录的相对路径。没有则不填。多个文件或目录以空格分隔，例如：src1/ src2/ src3/test.c
+#注：Java语言配置编译后的.class文件所在路径,最好精确到classes文件夹，否则会扫描各类依赖包。
+#JS语言：eslint默认不递归扫描，建议路径格式为：src1/**/*.js  src2/**/*.js
+#Go语言：路径格式为：src1/... src2/... src3/test.go
+#其他语言：路径格式不变：src1/ src2/ src3/test.c
+CHECK_PATH=src/**/*.js,src/**/*.vue
+#静态代码检查shell脚本，没有则不填。例如：产品级的网元可以提供一个静态代码检查的shell脚本来完成该产品下所有网元的静态代码检查。
+CHECK_SHELL=scripts/lint.sh
+#静态代码检查路径，对应CODECHECK_LANGUAGE2字段语言的静态代码检查路径，没有则不填
+LANGUAGE2_CHECKPATH=
+#静态代码检查路径，对应CODECHECK_LANGUAGE3字段语言的静态代码检查路径，没有则不填
+LANGUAGE3_CHECKPATH=
+
+#静态代码检查需要排除的代码相对路径。相对路径是基于网元根目录的相对路径。没有则不填。各语言排除扫描路径格式说明如下：
+#Java语言：配置findbugs工具参数[-exclude]对应的filter文件，填写相对路径是基于git库根目录的相对路径。例如：exclude-path/filter.xml
+#JS语言：配置eslint工具参数[--ignore-path]对应的.eslintignore文件，填写相对路径是基于git库根目录的相对路径，例如：exclude-path/.eslintignore
+#C++语言：配置cppcheck工具参数[-i]对应的路径，填写相对路径是基于git库根目录的相对路径，多个文件或者路径以英文逗号隔开。例如：src/,inc/,src/test.cpp
+#Go语言：暂时没有该参数配置（待定）
+#Python语言：配置pylint工具参数[--ignore]对应的文件,多个文件名以英文逗号分隔,只写文件名，不带路径。例如：test1.py,test2.py,test3.py.
+#Lua语言：配置luacheck工具参数[--exclude-files]对应的文件名,不带路径，多个文件以空格分隔。例如：filename1 filename2 filename3
+CHECK_IGNORE_PATH=.eslintignore
+#静态代码检查需要排除的代码相对路径。对应CODECHECK_LANGUAGE2字段语言的静态代码检查排除路径，没有则不填
+LANGUAGE2_IGNORE_PATH=
+#静态代码检查需要排除的代码相对路径。对应CODECHECK_LANGUAGE3字段语言的静态代码检查排除路径，没有则不填
+LANGUAGE3_IGNORE_PATH=
+
+[DOCKER]
+#相对网元根目录的Dockerfile文件的相对路径，只是路径，不带文件名。例如src1/dockerpath/
+DOCKERFILEPATH=
+#docker镜像文件名,必须使用小写名。例如：k8s-deploy/nephele-backend; historage/dbnm
+#IMAGENAME=
+IMAGENAME=
+#DOCKER镜像打包脚本。网元可以提供一个docker镜像打包的shell脚本，jenkins会将docker镜像的推送地址作为参数传给该脚本，格式为：10.18.xxx.xxx:1000.没有则不填。
+DOCKER_SHELL=
+
+[DEPLOY]
+DEPLOY_FLAG=0
+###自动化部署cicd项目对应的namespace名。例如：basics-tenant-cicd-hivip。
+CICD_PROJECT=
+###每个网元对应的容器云的服务名，例如：hivip-vipbenefit-svc
+PROJECT_SERVICE=

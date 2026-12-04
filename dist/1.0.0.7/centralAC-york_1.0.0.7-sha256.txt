@@ -1,0 +1,15 @@
+{
+    "productCodeInfo": {
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "hitachi_cat1_ac_york"
+    },
+    "sceneCodeList": [
+        "Cat1CentralACTopPic"
+    ]
+}
+流程
+Propose
+
+apply
+
+Archive

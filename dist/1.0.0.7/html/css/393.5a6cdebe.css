@@ -1,0 +1,148 @@
+.additional-function-sort[data-v-a49143c0] {
+  min-height: 100vh;
+  background: #222426;
+  padding-bottom: 16vw;
+  box-sizing: border-box;
+}
+.additional-function-sort .save-btn[data-v-a49143c0] {
+  font-size: 4vw;
+  color: hsla(0, 0%, 100%, 0.6);
+  cursor: pointer;
+  font-weight: 400;
+  margin-right: 1.33333vw;
+  -webkit-transition: color 0.3s ease;
+  transition: color 0.3s ease;
+}
+.additional-function-sort .save-btn[data-v-a49143c0]:active {
+  opacity: 0.7;
+}
+.additional-function-sort .empty-state[data-v-a49143c0] {
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  margin: 4vw 4.26667vw;
+  height: 80vw;
+  font-size: 3.73333vw;
+  color: hsla(0, 0%, 100%, 0.4);
+}
+.additional-function-sort .empty-state[data-v-a49143c0],
+.additional-function-sort .function-grid[data-v-a49143c0] {
+  display: -webkit-box;
+  display: flex;
+  width: 92.53333vw;
+  background: rgba(82, 89, 104, 0.2);
+  border-radius: 5.33333vw;
+  -webkit-backdrop-filter: blur(8.18133vw);
+  backdrop-filter: blur(8.18133vw);
+}
+.additional-function-sort .function-grid[data-v-a49143c0] {
+  flex-wrap: wrap;
+  padding: 5.33333vw;
+  margin: 2.66667vw 4.26667vw 3.2vw;
+  box-sizing: border-box;
+}
+.additional-function-sort .work-modes-ls-item[data-v-a49143c0] {
+  position: relative;
+  width: calc(25% - 2.4vw);
+  margin-right: 3.2vw;
+  margin-top: 5.33333vw;
+  cursor: move;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  flex-direction: column;
+  -webkit-box-align: center;
+  align-items: center;
+}
+.additional-function-sort .work-modes-ls-item[data-v-a49143c0]:nth-child(4n) {
+  margin-right: 0;
+}
+.additional-function-sort .work-modes-ls-item[data-v-a49143c0]:nth-child(-n + 4) {
+  margin-top: 0;
+}
+.additional-function-sort .work-modes-ls-item .drag-handle[data-v-a49143c0] {
+  position: absolute;
+  top: -0.53333vw;
+  right: 2.66667vw;
+  width: 4.53333vw;
+  height: 4.53333vw;
+  z-index: 2;
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.additional-function-sort .work-modes-ls-item .drag-handle img[data-v-a49143c0] {
+  width: 100%;
+  height: 100%;
+}
+.additional-function-sort .work-modes-ls-item .bg-color[data-v-a49143c0] {
+  width: 14.93333vw;
+  height: 14.93333vw;
+  border-radius: 50%;
+  background: rgba(82, 89, 104, 0.15);
+  -webkit-backdrop-filter: blur(8.18133vw);
+  backdrop-filter: blur(8.18133vw);
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.additional-function-sort .work-modes-ls-item .bg-color .bg-color-img[data-v-a49143c0] {
+  width: 6.4vw;
+  height: 6.4vw;
+}
+.additional-function-sort .work-modes-ls-item .work-modes-ls-item-name[data-v-a49143c0] {
+  font-size: 3.46667vw;
+  color: #fff;
+  text-align: center;
+  margin-top: 1.6vw;
+  line-height: 4.93333vw;
+  font-family: PingFangSC-Regular, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  padding: 0 1.06667vw;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.additional-function-sort .chosen-card[data-v-a49143c0] {
+  opacity: 0.8;
+}
+.additional-function-sort .chosen-card .bg-color[data-v-a49143c0] {
+  -webkit-transform: scale(1.05);
+  transform: scale(1.05);
+}
+.additional-function-sort .drag-card[data-v-a49143c0] {
+  opacity: 0.9;
+}
+.additional-function-sort .drag-card .bg-color[data-v-a49143c0] {
+  -webkit-transform: scale(1.1);
+  transform: scale(1.1);
+  box-shadow: 0 2.13333vw 4.26667vw rgba(0, 0, 0, 0.4);
+}
+.additional-function-sort .ghost-card[data-v-a49143c0] {
+  opacity: 0.3;
+}
+.additional-function-sort .ghost-card .bg-color[data-v-a49143c0] {
+  background: hsla(0, 0%, 100%, 0.05);
+}
+.additional-function-sort .footer-tip[data-v-a49143c0] {
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 3.46667vw;
+  color: hsla(0, 0%, 100%, 0.3);
+  padding: 0 4.26667vw;
+}

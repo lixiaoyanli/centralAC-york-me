@@ -1,0 +1,53 @@
+{
+  "header": {
+    "messageId": "1679051224360",
+    "timestamp": 1679051224498
+  },
+  "payload": {
+    "status": "SUCCESS",
+    "sceneList": [
+      {
+        "sceneCode": "AIRMainPageTopPic",
+        "resourceList": [
+          {
+            "resourceCode": "acType,workMode,actionPic",
+            "resourceValue": "guiji,2,1",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049424500_hUI5igy3.png"]
+          },
+          {
+            "resourceCode": "acType,workMode,actionPic",
+            "resourceValue": "guiji,1,1",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049400901_fqj6y5j5.png"]
+          },
+          {
+            "resourceCode": "acType,workMode,actionPic",
+            "resourceValue": "guiji,1,2",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049347490_c7ZqFsXv.png"]
+          },
+          {
+            "resourceCode": "acType,workMode,actionPic",
+            "resourceValue": "guiji,2,2",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049367682_5yTYAc6p.png"]
+          },
+          {
+            "resourceCode": "acType,powerStatus",
+            "resourceValue": "guiji,1",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049109269_ddfGBvon.png"]
+          },
+          {
+            "resourceCode": "acType,powerStatus",
+            "resourceValue": "guiji,0",
+            "resourceType": 1,
+            "resourceUrlList": ["https://img-download-iot.hismarttv.com/display/resource/1679049022978_KhCgKQ1z.png"]
+          }
+        ]
+      }
+    ]
+  },
+  "signatureServer": "adTjRQRKMgbKZyHaBWqR8+KeuoelLxB53GMuhQLKzQNrCKXiqtsQQrX2gdE9J5VePUvxklmGXl3qiEpkEicvcw=="
+}

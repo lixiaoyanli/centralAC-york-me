@@ -1,0 +1,192 @@
+.temperature-detail-page[data-v-2a3c2103] {
+  width: 100%;
+  min-height: 100%;
+  background: #222426;
+  color: #fff;
+}
+.page-hero[data-v-2a3c2103] {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.page-hero[data-v-2a3c2103] .nav-bar-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: transparent;
+}
+.page-hero-bg[data-v-2a3c2103] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  object-fit: fill;
+  pointer-events: none;
+}
+.hero-body[data-v-2a3c2103] {
+  position: relative;
+  z-index: 1;
+  padding: 4.26667vw 5.33333vw 8vw;
+  min-height: 57.33333vw;
+}
+.page-body[data-v-2a3c2103] {
+  padding: 0 5.33333vw 10.66667vw;
+}
+.trend-title-row[data-v-2a3c2103] {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  margin: 0 1.06667vw 3.2vw;
+  cursor: pointer;
+}
+.trend-title[data-v-2a3c2103] {
+  font-size: 4vw;
+  font-weight: 500;
+  color: hsla(0, 0%, 100%, 0.92);
+}
+.trend-tip-icon[data-v-2a3c2103] {
+  position: relative;
+  top: -1px;
+  width: 5.33333vw;
+  height: 5.33333vw;
+  margin-left: 1.6vw;
+}
+.current-temp[data-v-2a3c2103] {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: baseline;
+  align-items: baseline;
+  -webkit-box-pack: center;
+  justify-content: center;
+  margin-top: 2.66667vw;
+  margin-bottom: 11.06667vw;
+}
+.current-temp--with-label[data-v-2a3c2103] {
+  margin-bottom: -1.6vw;
+}
+.current-label[data-v-2a3c2103] {
+  font-family: PingFangSC-Regular, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  font-size: 2.93333vw;
+  color: hsla(0, 0%, 100%, 0.6);
+  margin-bottom: 7.46667vw;
+}
+.current-label[data-v-2a3c2103],
+.temp-value[data-v-2a3c2103] {
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  letter-spacing: 0;
+}
+.temp-value[data-v-2a3c2103] {
+  font-family: Oswald, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 12vw;
+  color: hsla(0, 0%, 100%, 0.92);
+}
+.temp-unit[data-v-2a3c2103] {
+  margin-left: 1.06667vw;
+  font-size: 4.8vw;
+  color: hsla(0, 0%, 100%, 0.85);
+}
+.comfort-scale[data-v-2a3c2103] {
+  position: absolute;
+  top: 48vw;
+  left: 5.33333vw;
+  right: 5.33333vw;
+}
+.scale-track[data-v-2a3c2103] {
+  position: relative;
+  height: 4.8vw;
+}
+.scale-indicator[data-v-2a3c2103] {
+  position: absolute;
+  top: -4vw;
+  height: 10.4vw;
+  z-index: 1;
+}
+.scale-bar[data-v-2a3c2103] {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3.2vw;
+  border-radius: 3.2vw;
+  background: -webkit-linear-gradient(left, #77c4ff, #c4d79f 45%, #ffb347);
+  background: linear-gradient(90deg, #77c4ff, #c4d79f 45%, #ffb347);
+}
+.scale-labels[data-v-2a3c2103] {
+  margin-top: 2.66667vw;
+  font-family: PingFangSC-Regular, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  font-size: 3.46667vw;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  letter-spacing: 0;
+  color: hsla(0, 0%, 100%, 0.92);
+}
+.scale-labels[data-v-2a3c2103],
+.statistic-info[data-v-2a3c2103] {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+.statistic-info[data-v-2a3c2103] {
+  position: absolute;
+  top: 36.53333vw;
+  left: 5.33333vw;
+  right: 5.33333vw;
+}
+.statistic-item[data-v-2a3c2103] {
+  font-size: 3.46667vw;
+  color: hsla(0, 0%, 100%, 0.6);
+}
+.level-title[data-v-2a3c2103] {
+  font-size: 4vw;
+  color: hsla(0, 0%, 100%, 0.92);
+  text-align: center;
+  padding: 12vw 0 8vw;
+}
+.level-box[data-v-2a3c2103] {
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  height: 10.66667vw;
+  padding: 0 4.93333vw;
+  background-color: #36393b;
+  margin: 0 5.33333vw 5.33333vw;
+  border-radius: 5.33333vw;
+}
+.level-box[data-v-2a3c2103],
+.level-item[data-v-2a3c2103] {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+}
+.level-item[data-v-2a3c2103] {
+  border-radius: 10.66667vw;
+  opacity: 1;
+  -webkit-box-pack: center;
+  justify-content: center;
+  font-size: 3.46667vw;
+}
+.level1[data-v-2a3c2103] {
+  color: #55ca4b;
+}
+.level2[data-v-2a3c2103] {
+  color: #ffaa16;
+}
+.level3[data-v-2a3c2103] {
+  color: #ff3141;
+}
+.air-quality-description[data-v-2a3c2103] {
+  font-family: PingFangSC-Regular, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  font-size: 3.73333vw;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0;
+  color: hsla(0, 0%, 100%, 0.6);
+  padding: 0 5.33333vw;
+}
