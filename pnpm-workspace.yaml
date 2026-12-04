@@ -1,0 +1,8 @@
+allowBuilds:
+  core-js: set this to true or false
+  core-js-pure: set this to true or false
+  cssnano: set this to true or false
+  yorkie: set this to true or false
+minimumReleaseAgeExclude:
+  - '@aiot-jhk/ui@1.0.0'
+verifyDepsBeforeRun: false

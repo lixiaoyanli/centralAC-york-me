@@ -1,0 +1,234 @@
+@import '../assets/css/JHKBrandThemeLess.less';
+@import '../assets/css/JHKPublicLess.less';
+.jhk-base-card {
+  padding: 14.5px 20px;
+  background: var(--component-base-card-background);
+  &.multiple-card {
+    position: relative;
+    border: none;
+    transform: rotate(0deg);
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 20px;
+      background: var(--component-base-card-hairline);
+      width: calc(100% - 40px);
+      height: 1px;
+      transform: scaleY(0.5);
+      transform-origin: 0 0;
+    }
+    &:last-child {
+      &::after {
+        display: none;
+      }
+    }
+  }
+  &.home-page {
+    // background: rgba(255, 255, 255, 0.4);
+    // & ~ .jhk-base-card {
+    //   border-top: 0.5px solid rgba(0, 0, 0, 0.1);
+    // }
+    position: relative;
+    background: var(--component-base-card-bg-color);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      border-radius: 20px;
+      background: var(--component-base-card-border-color);
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: destination-out;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+  }
+  &:first-child {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+
+  &:last-child {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+
+  &.only-one {
+    border-radius: 20px;
+  }
+}
+[data-theme='tresor'] .jhk-base-card {
+  &.home-page {
+    &::before {
+      -webkit-mask: linear-gradient(to bottom right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+    }
+  }
+}
+// .jhk-base-card ~ .jhk-base-card {
+//   border-top: 0.5px solid rgba(235, 235, 235, 1);
+// }
+.card-content {
+  display: flex;
+  align-items: center;
+}
+
+.card-icon {
+  width: 45.5px;
+  height: 45.5px;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.card-info {
+  flex: 1;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .card-top-title {
+    // font-family: @PingFangSC-Regular;
+    font-size: 15px;
+    color: var(--component-base-card-top-txt-color);
+    letter-spacing: 0;
+    font-weight: 400;
+    line-height: 21px;
+  }
+}
+
+.arrow-img {
+  margin-left: 4px;
+  width: 18px;
+  height: 18px;
+}
+.card-top-right {
+  display: flex;
+  align-items: center;
+  .right-txt {
+    font-size: 15px;
+    color: var(--component-base-card-right-txt-color);
+    letter-spacing: 0;
+    text-align: right;
+    font-weight: 400;
+  }
+
+  .right-txt-selected {
+    color: var(--component-base-card-top-txt-color);
+  }
+}
+.card-bottom {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--component-base-card-card-bottom-txt-color);
+  letter-spacing: 0;
+  line-height: 16px;
+  font-weight: 400;
+}
+
+/**
+* asko品牌风格
+*/
+.asko {
+  &.jhk-base-card {
+    background: rgba(255, 255, 255, 0.06);
+    // & ~ .jhk-base-card {
+    //   border-top: 0.5px solid rgba(255, 255, 255, 0.06);
+    // }
+    &.multiple-card {
+      position: relative;
+      border: none;
+      transform: rotate(0deg);
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.06);
+        width: calc(100% - 40px);
+        height: 1px;
+        transform: scaleY(0.5);
+        transform-origin: 0 0;
+      }
+      &:last-child {
+        &::after {
+          display: none;
+        }
+      }
+    }
+    .card-top {
+      .card-top-title {
+        color: @asko-first-level-text-color;
+      }
+    }
+    .card-top-right {
+      .right-txt {
+        color: @third-level-text-color;
+      }
+
+      .right-txt-selected {
+        color: @third-level-text-color;
+      }
+    }
+    .card-bottom {
+      color: @fourth-level-text-color;
+    }
+  }
+}
+
+/**
+* 古洛尼品牌风格
+*/
+.gorenje {
+  &.jhk-base-card {
+    .card-top-right {
+      .right-txt {
+        color: @first-level-text-color;
+      }
+
+      .right-txt-selected {
+        color: @first-level-text-color;
+      }
+    }
+  }
+}
+
+/**
+* 约克品牌风格
+*/
+.york {
+  &.jhk-base-card {
+    background: rgba(82, 89, 104, 0.18);
+
+    &.multiple-card {
+      &::after {
+        background: rgba(255, 255, 255, 0.06);
+      }
+    }
+
+    .card-top {
+      .card-top-title {
+        color: @york-first-level-text-color; // 白色
+      }
+    }
+
+    .card-top-right {
+      .right-txt {
+        color: @york-second-level-text-color; // 半透明白色
+      }
+
+      .right-txt-selected {
+        color: @york-first-level-text-color; // 白色
+      }
+    }
+
+    .card-bottom {
+      color: @york-third-level-text-color; // 半透明白色
+    }
+  }
+}

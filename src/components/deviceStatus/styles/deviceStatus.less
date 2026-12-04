@@ -1,0 +1,200 @@
+// 设备状态组件公共样式
+
+.device-status {
+  text-align: center;
+  z-index: 10;
+
+  .online {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .online-swiper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .online,
+  .online-swiper {
+    color: #ffffff;
+    letter-spacing: 0;
+  }
+
+  .off-text {
+    font-family: @PingFangSC-Semibold;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  // 设计稿：大号模式名（如「节能新风」）
+  .status-text {
+    font-size: 21px;
+    line-height: 30px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    letter-spacing: 0px;
+    white-space: nowrap;
+    margin-bottom: 10px;
+
+    // 多段状态时，后续行缩小，避免占满屏
+    & + .status-text {
+      font-size: 18px;
+      line-height: 26px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 0;
+      margin-bottom: 4px;
+    }
+  }
+
+  // 设计稿：模式名下方次级状态（如「预热运行中」），距第一级 10px（间距由第一级 status-text 自带的 margin-bottom 提供）
+  .running-text {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    letter-spacing: 0.5px;
+    margin-top: 0;
+    font-family: @PingFangSC-Regular;
+  }
+
+  // 第三级：室内温度（无第二级时正好位于第一级下方 10px：第一级自带 10px 下边距，此处不再叠加）
+  .room-temp-text {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.75);
+    letter-spacing: 0.5px;
+    margin-top: 0;
+    text-align: left;
+    font-family: @PingFangSC-Regular;
+  }
+
+  // 有第二级时，第三级在第二级下方 10px（第二级只有 margin-top，无下边距）
+  .running-text + .room-temp-text {
+    margin-top: 10px;
+  }
+
+  // 设定温度（线控器）
+  .set-temperature {
+    position: absolute;
+    top: 83px;
+    right: 73px;
+    font-size: 25px;
+    font-weight: 500;
+    color: #ececec;
+    font-family: @PingFangSC-Regular;
+    display: flex;
+    align-items: baseline;
+    .set-temperature-unit {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+  }
+
+  .deviceContent {
+    position: relative;
+  }
+
+  .not-show-five-dimensional-deviceContent {
+    .online-swiper,
+    .online {
+      margin-top: -52px;
+      margin-bottom: 85px;
+
+      .status-text {
+        font-size: 21px;
+        line-height: 30px;
+        margin-bottom: 10px;
+      }
+
+      .running-text {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}
+
+// 离线态复用在线态的左右布局（.device-info-row），跟随栏目正常文档流，不再绝对居中
+.text-bold {
+  color: #ffffff;
+}
+.off-bold {
+  font-size: 22px;
+  line-height: 50px;
+  color: #ffffff;
+  opacity: 0.9;
+  text-align: left;
+  font-family: @PingFangSC-Semibold;
+  letter-spacing: 1px;
+}
+
+.device-status-offline.not-show-five-dimensional-status {
+  .off-bold {
+    font-size: 24px;
+    line-height: 50px;
+    margin-top: -52px;
+    margin-bottom: 85px;
+  }
+}
+
+.on-control {
+  margin-left: 10px;
+  padding: 0 11px;
+  height: 24px;
+  background: @icon-background-poweron;
+  box-shadow: inset 0px -2px 3px 0px rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+  z-index: 12;
+  display: flex;
+  align-items: center;
+}
+
+.aldehyde-info {
+  display: flex;
+  justify-content: center;
+  height: 24px;
+  align-items: center;
+}
+
+.off-text {
+  display: flex;
+  align-items: center;
+}
+
+.font-bold {
+  font-family: @PingFangSC-Semibold;
+}
+
+// 顶部：左侧状态文案 + 右侧拟物图（对齐设计稿左右分区）
+.device-info-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 65px 16px 12px 30px;
+  margin-bottom: 0;
+  box-sizing: border-box;
+  min-height: 200px;
+}
+
+.device-status-left {
+  flex: 1;
+  min-width: 0;
+  max-width: 155px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-right: 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}

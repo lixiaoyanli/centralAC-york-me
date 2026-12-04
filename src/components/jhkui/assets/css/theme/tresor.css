@@ -1,0 +1,109 @@
+[data-theme='tresor'] {
+  /* 二级页通用背景色 */
+  --component-bg: #201419;
+  /* 系统高亮色 */
+  --component-system-high-light: #da9d7a;
+  /* 一级文本颜色 */
+  --component-text-first: #ececec;
+  /* 二级文本颜色 */
+  --component-text-second: #cccccc;
+  /* 三级文本颜色 */
+  --component-text-third: #ececec;
+  /* 弹框确定键字体颜色 */
+  --component-button-confirm: #da9d7a;
+  /* 弹框取消键字体颜色 */
+  --component-button-cancel: #cccccc;
+  /* 卡片背景色 */
+  --component-card-bg: rgba(76, 62, 66, 0.18);
+  /* picker选择器选中行背景色 */
+  --component-picker-frame-bg: rgba(247, 246, 248, 0.06);
+  /* 告警提示背景色 */
+  --component-warn-card-bg: rgba(203, 38, 50, 0.7);
+  /* 消息提醒背景色 */
+  --component-warn-info-bg: rgba(0, 0, 0, 0.8);
+
+  /* JHKFunctionCard */
+  --component-functioncard-bg: linear-gradient(-76deg, rgba(76, 62, 66, 0.21) 0%, rgba(76, 62, 66, 0.3) 100%);
+  --component-functioncard-item-bg: rgba(255, 255, 255, 0.07);
+  --component-functioncard-item-bg-active: linear-gradient(144deg, #ddb99d 0%, #dc9d79 100%);
+  --component-functioncard-item-box-shadow: rgba(255, 255, 255, 0.45);
+  --component-functioncard-item-name: rgba(236, 236, 236, 0.8);
+  --component-functioncard-item-name-active: #ececec;
+  /* JHKDialog */
+  --component-dialog-bg: #201419;
+  --component-dialog-hairline: rgba(255, 255, 255, 0.06);
+  /* 输入框的背景色 */
+  --component-dialog-field-bg: #281d22;
+  /* 输入框的光标颜色 */
+  --component-dialog-field-caret-color: #da9d7a;
+  /* 输入框的错误提示色 */
+  --component-dialog-field-error-message: #ff0d2c;
+  /* 输入框的文本色 */
+  --component-dialog-field-control: #cccccc;
+  /* 输入框的边框色 */
+  --component-dialog-field-border: rgba(255, 255, 255, 0.04);
+  --component-dialog-field-placeholder: #999999;
+  /* 底部选择border */
+  --component-dialog-bottom-icon-border: transparent;
+  --component-dialog-bottom-icon-bg-color: rgba(255, 255, 255, 0.16);
+
+  /* JHKButton */
+  --component-button-default-border-color: rgba(220, 158, 123, 1);
+  --component-button-default-color: #f7ebd5;
+  --component-button-default-background: linear-gradient(
+    118deg,
+    rgba(221, 207, 186, 0.1) 0%,
+    rgba(220, 157, 121, 0.1) 100%
+  );
+  --component-button-primary-background: linear-gradient(125deg, #ddcfba 0%, #dc9d79 100%);
+  --component-button-primary-color: #1c1015;
+  --component-button-danger-border-color: rgba(214, 16, 41, 1);
+  --component-button-danger-color: #ff0d2c;
+  --component-button-text-color: #1677ff;
+
+  /* JHKBaseCard */
+  --component-base-card-background: rgba(76, 62, 66, 0.18);
+  --component-base-card-hairline: rgba(255, 255, 255, 0.1);
+  --component-base-card-top-txt-color: #ececec;
+  --component-base-card-right-txt-color: #ececec;
+  --component-base-card-card-bottom-txt-color: #999999;
+  --component-base-card-bg-color: rgba(255, 255, 255, 0.4);
+  --component-base-card-border-color: linear-gradient(to bottom right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+  --component-base-card-mask-color: linear-gradient(#4c3e42 0 0) content-box, linear-gradient(#4c3e42 0 0);
+
+  /* JHKEmptyCard */
+  --component-empty-card-background: #180f12;
+  --component-empty-card-background-retry: linear-gradient(116deg, #ddcfba 0%, #dc9d79 100%);
+  --component-empty-card-box-shadow: 0 0px 0px rgba(24, 193, 194, 0.13);
+  --component-empty-card-box-border: 1px solid rgba(255, 255, 255, 0.45);
+  --component-empty-card-retry-color: #1a1a1a;
+
+  /* JHKNavBar */
+  --component-nav-bar-title-color: #ececec;
+
+  /* OperationBlank */
+  --component-operation-blank-color: #ececec;
+
+  /* JHKSideBar */
+  --component-side-bar-background: rgba(0, 0, 0, 0.1);
+  --component-side-bar-border-right: 1px solid #191a20;
+  --component-side-bar-select-color: #da9d7a;
+  --component-side-bar-select-background: #191a20;
+  --component-side-bar-select-after: radial-gradient(circle at 0% 0%, transparent 2.13333vw, #191a20 0);
+  --component-side-bar-select-before: radial-gradient(circle at 0% 100%, transparent 8px, #191a20 0);
+
+  /* JHKDeviceCard */
+  --component-device-card-background: rgba(76, 62, 66, 0.18);
+  --component-device-card-device-name-color: #fff;
+
+  /* JHKSwitch */
+  --component-switch-active-background: linear-gradient(131deg, #ddcfba 0%, #dc9d79 100%);
+  --component-switch-unactive-background: rgba(255, 255, 255, 0.06);
+
+  /* JHKColumnTitle */
+  --component-column-title-homepage-color: #ffffff;
+
+  /* JHKPicker */
+  --component-picker-columns-bg: rgba(76, 62, 66, 0.18);
+  --component-picker-mask-bg: rgba(76, 62, 66, 0.18);
+}

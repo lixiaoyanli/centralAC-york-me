@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'Oswald-Regular';
+  font-style: normal;
+  font-weight: 400;
+  /* swap：先用 fallback 渲染，字体就绪后替换。配合下方预热提前加载，
+     开关机渲染五维数字时字体通常已就绪，避免先闪普通字体，且不产生空白。 */
+  font-display: swap;
+  src: url('@/assets/font/Oswald-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'Oswald-Bold';
+  font-style: normal;
+  font-weight: bold;
+  src: url('@/assets/font/Oswald-Bold.ttf');
+}
+
+/* Oswald-Medium */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url('@/assets/font/Oswald.ttf') format('truetype');
+}
+
+/* 字体预热：页面加载时即触发 Oswald 字体下载，避免开关机首次渲染五维数字时才加载导致的字体闪现 */
+body::after {
+  content: '0123456789%';
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-family: 'Oswald-Regular', 'Oswald', sans-serif;
+}

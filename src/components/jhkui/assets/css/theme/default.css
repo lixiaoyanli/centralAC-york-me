@@ -1,0 +1,108 @@
+:root,
+[data-theme='default'] {
+  /* 二级页通用背景色 */
+  --component-bg: #f7f6f8;
+  /* 系统高亮色 */
+  --component-system-high-light: #26d0d4;
+  /* 一级文本颜色 */
+  --component-text-first: #1a1a1a;
+  /* 二级文本颜色 */
+  --component-text-second: #666666;
+  /* 三级文本颜色 */
+  --component-text-third: #999999;
+  /* 四级文本颜色 */
+  --component-text-fourth: #cccccc;
+  /* 弹框确定键字体颜色 */
+  --component-button-confirm: #26d0d4;
+  /* 弹框取消键字体颜色 */
+  --component-button-cancel: #666666;
+  /* 卡片背景色 */
+  --component-card-bg: #fff;
+  /* picker选择器选中行背景色 */
+  --component-picker-frame-bg: rgba(153, 153, 153, 0.1);
+  /* 告警提示背景色 */
+  --component-warn-card-bg: rgba(255, 49, 65, 0.4);
+  /* 消息提醒背景色 */
+  --component-warn-info-bg: rgba(19, 48, 48, 0.3);
+
+  /* JHKFunctionCard */
+  --component-functioncard-bg: rgba(255, 255, 255, 0.3);
+  --component-functioncard-item-bg: rgba(255, 255, 255, 0.54);
+  --component-functioncard-item-bg-active: #17dce0;
+  --component-functioncard-item-active-border: transparent;
+  --component-functioncard-item-box-shadow: rgba(24, 193, 194, 0.24);
+  --component-functioncard-item-name: rgba(26, 26, 26, 0.7);
+  --component-functioncard-item-name-active: #1a1a1a;
+  /* JHKDialog */
+  --component-dialog-bg: #ffffff;
+  --component-dialog-hairline: #e6e6e6;
+  /* 输入框的背景色 */
+  --component-dialog-field-bg: #ffffff;
+  /* 输入框的光标颜色 */
+  --component-dialog-field-caret-color: #26d0d4;
+  /* 输入框的错误提示色 */
+  --component-dialog-field-error-message: #ff3141;
+  /* 输入框的文本色 */
+  --component-dialog-field-control: #1a1a1a;
+  /* 输入框的边框色 */
+  --component-dialog-field-border: rgba(206, 206, 206, 1);
+  --component-dialog-field-placeholder: #cccccc;
+
+  /* JHKButton */
+  --component-button-default-border-color: rgba(204, 204, 204, 1);
+  --component-button-default-color: #1a1a1a;
+  --component-button-default-background: transparent;
+  --component-button-primary-background: linear-gradient(180deg, #2bd2d6 0%, #4cdfe2 96%);
+  --component-button-primary-color: #fff;
+  --component-button-danger-border-color: rgba(255, 49, 65, 1);
+  --component-button-danger-color: #ff3141;
+  --component-button-text-color: #1677ff;
+
+  /* JHKBaseCard */
+  --component-base-card-background: #ffffff;
+  --component-base-card-hairline: rgba(0, 0, 0, 0.1);
+  --component-base-card-top-txt-color: #1a1a1a;
+  --component-base-card-right-txt-color: #1a1a1a;
+  --component-base-card-card-bottom-txt-color: rgba(26, 26, 26, 0.7);
+  --component-base-card-bg-color: rgba(255, 255, 255, 0.4);
+  --component-base-card-border-color: linear-gradient(to bottom right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+  --component-base-card-mask-color: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+
+  /* JHKEmptyCard */
+  --component-empty-card-background: #f7f6f8;
+  --component-empty-card-background-retry: linear-gradient(180deg, #2bd2d6 0%, #4cdfe2 100%);
+  --component-empty-card-box-shadow: 0px 11px 22px 0px rgba(24, 193, 194, 0.13);
+  --component-empty-card-box-border: 0px solid rgba(255, 255, 255, 0.45);
+  --component-empty-card-retry-color: #ffffff;
+
+  /* JHKNavBar */
+  --component-nav-bar-title-color: #333;
+
+  /* OperationBlank */
+  --component-operation-blank-color: #333333;
+
+  /* JHKSideBar */
+  --component-side-bar-background: #f7f6f8;
+  --component-side-bar-border-right: 1px solid #fff;
+  --component-side-bar-select-color: #26d0d4;
+  --component-side-bar-select-background: #fff;
+  --component-side-bar-select-after: radial-gradient(circle at 0% 0%, transparent 2.13333vw, #fff 0);
+  --component-side-bar-select-before: radial-gradient(circle at 0% 100%, transparent 8px, #fff 0);
+
+  /* JHKDeviceCard */
+  --component-device-card-background: #fff;
+  --component-device-card-device-name-color: #1a1a1a;
+
+  /* JHKSwitch */
+  --component-switch-active-background: linear-gradient(180deg, #2ed3d7 0%, #4cdfe2 100%);
+  --component-switch-unactive-background: rgba(0, 0, 0, 0.1);
+
+  /* JHKColumnTitle */
+  --component-column-title-homepage-color: #333333;
+
+  /* JHKPicker */
+  --component-picker-columns-bg: #ffffff;
+  --component-picker-mask-bg:
+    linear-gradient(180deg, hsla(0, 0%, 100%, 0.9), hsla(0, 0%, 100%, 0.4)),
+    linear-gradient(0deg, hsla(0, 0%, 100%, 0.9), hsla(0, 0%, 100%, 0.4));
+}

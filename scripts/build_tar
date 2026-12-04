@@ -1,0 +1,26 @@
+#!/bin/bash
+
+echo $1
+export CUST=$1
+
+TOOL_PATH="$(dirname "$(pwd)")"
+
+cd $TOOL_PATH
+
+chown -R root:root node_modules/.bin
+chmod 755 -R node_modules/.bin
+
+export NODE_HOME=/var/node-v16.20.2-linux-x64
+export PATH=$NODE_HOME/bin:$PATH
+export NODE_PATH=$NODE_HOME/lib/node_modules
+
+if [ "$GERRIT_EVENT_TYPE" = "patchset-created" ];then
+  echo "GERRIT_EVENT_TYPE is patchset-created, skip build."
+else
+  echo "change-merged build start"
+
+  npm run build:cloud
+  node ./scripts/pack_assets.js
+
+  echo "change-merged build end"
+fi

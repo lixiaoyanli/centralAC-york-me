@@ -1,0 +1,794 @@
+* {
+  /* 解决ios15以上版本可以拖拽文字、图像 */
+  -webkit-user-drag: none;
+}
+
+*:not(input, textarea) {
+  // 该设置影响IOS输入框获取焦点功能,需排除输入框
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* 清除滚动条 */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body,
+#app,
+.page-container {
+  height: 100%;
+  width: 100%;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+body {
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #2c3e50;
+}
+
+img {
+  -webkit-touch-callout: none !important;
+}
+
+div,
+p,
+button {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.flex-spacebetween-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-spacearound-center {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.flex-center-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-wrap-spacebetween-start {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: flex-start;
+}
+
+.flex-warp-center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.grid-space-between {
+  display: grid;
+  justify-content: space-between;
+  grid-template-columns: repeat(auto-fill, 74px);
+  grid-gap: 12px;
+}
+
+/* 清除浮动 */
+.clear-fix::before,
+.clear-fix::after {
+  content: ' ';
+  display: block;
+  clear: both;
+}
+
+.border-bottom-1px,
+.border-right-1px,
+.border-top-1px,
+.px1-border,
+.border-left-1px {
+  position: relative;
+  border: none;
+  transform: rotate(0deg);
+}
+
+.border-bottom-1px:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #e6e6e6;
+  width: 100%;
+  height: 1px;
+  transform: scaleY(0.5);
+  transform-origin: 0 0;
+}
+
+.border-top-1px:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #e6e6e6;
+  width: 100%;
+  height: 1px;
+  transform: scaleY(0.5);
+  transform-origin: 0 0;
+}
+
+.border-right-1px:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: #e6e6e6;
+  width: 1px;
+  transform: scaleX(0.5);
+  transform-origin: 0 0;
+}
+
+.border-left-1px:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  background: #e6e6e6;
+  width: 1px;
+  transform: scaleX(0.5);
+  transform-origin: 0 0;
+}
+
+.px1-border::after {
+  width: 200%;
+  height: 200%;
+  content: '';
+  display: block;
+  box-sizing: border-box;
+  border-width: 1px;
+  /*no*/
+  border-style: solid;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  transform: scale(0.5);
+  pointer-events: none;
+}
+
+.ios-safe-bottom {
+  background: none;
+  width: 100%;
+  height: constant(safe-area-inset-bottom);
+  height: env(safe-area-inset-bottom);
+  flex: none;
+}
+
+// 通用底部button安全距离：安卓：固定20px；iOS:20px+安全距离-10px
+.ios-safe-bottom-10 {
+  background: none;
+  width: 100%;
+  height: calc(constant(safe-area-inset-bottom) - 10px);
+  height: calc(env(safe-area-inset-bottom) - 10px);
+  flex: none;
+}
+
+// 通用底部button安全距离
+.ios-android-safe-bottom {
+  background: none;
+  width: 100%;
+  padding-top: 20px;
+  height: calc(constant(safe-area-inset-bottom) - 10px);
+  height: calc(env(safe-area-inset-bottom) - 10px);
+  flex: none;
+}
+
+/* 超出变省略号 */
+.text-ellipsis {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.van-dialog__header {
+  padding-left: 24px;
+  padding-right: 24px;
+  color: #333333;
+  font-weight: 500;
+}
+
+.van-dialog__message {
+  font-family: PingFangSC-Medium, Helvetica, Arial, Verdana, Tahoma, sans-serif;
+  padding: 24px !important;
+  color: #333333 !important;
+  font-weight: 500 !important;
+  font-size: 16px !important;
+  line-height: 25px !important;
+}
+
+.van-dialog__content--isolated {
+  min-height: 99px;
+}
+
+.custom-switch-btn-size {
+  height: 19px;
+  width: 37.5px;
+}
+/* 功能说明弹框图标：覆盖公共 JHKDialog 的默认尺寸，缩小并保持清晰
+   （dialogContentList 挂载到 body，需全局样式 + !important 覆盖组件 scoped 样式） */
+.mode-tip-dialog .title-icon {
+  flex-shrink: 0;
+  width: 16px !important;
+  height: 16px !important;
+  object-fit: contain;
+}
+.van-toast--text {
+  min-width: 0;
+  padding: 12px 16px;
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.van-toast--text .van-toast__text {
+  font-family: @PingFangSC-Regular;
+  font-size: 15px;
+  color: #ffffff;
+  font-weight: 400;
+}
+.van-dialog__confirm .van-button__text {
+  font-weight: 500;
+}
+.android .van-dialog__confirm .van-button__text {
+  font-weight: bold !important;
+}
+.android .van-dialog__header {
+  font-weight: bold !important;
+}
+
+.font-bold {
+  font-weight: 500 !important;
+}
+
+.android .font-bold {
+  font-weight: bold !important;
+}
+.ios .ping-fang-sc {
+  font-family: PingFangSC-Medium, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+.text-white {
+  color: #ffffff !important;
+}
+
+.font-weight-500 {
+  font-weight: 500;
+}
+
+/* 字体大小 */
+.font-7 {
+  font-size: 7px !important;
+}
+
+.font-9 {
+  font-size: 9px !important;
+}
+
+.font-11 {
+  font-size: 11px !important;
+}
+
+.font-10 {
+  font-size: 10px !important;
+}
+
+.font-12 {
+  font-size: 12px !important;
+}
+
+.font-13 {
+  font-size: 13px !important;
+}
+
+.font-14 {
+  font-size: 14px !important;
+}
+
+.font-15 {
+  font-size: 15px !important;
+}
+
+.font-16 {
+  font-size: 16px !important;
+}
+
+.font-17 {
+  font-size: 17px !important;
+}
+
+.font-18 {
+  font-size: 18px !important;
+}
+
+.font-19 {
+  font-size: 19px !important;
+}
+
+.font-20 {
+  font-size: 20px !important;
+}
+
+.font-22 {
+  font-size: 22px !important;
+}
+
+.font-24 {
+  font-size: 24px !important;
+}
+
+.font-25 {
+  font-size: 25px !important;
+}
+
+.font-26 {
+  font-size: 26px !important;
+}
+
+.font-32 {
+  font-size: 32px !important;
+}
+
+// 左右margin
+.ml-5 {
+  margin-left: 5px;
+}
+
+.ml-10 {
+  margin-left: 10px;
+}
+
+.ml-6 {
+  margin-left: 6px;
+}
+
+.ml-8 {
+  margin-left: 8px;
+}
+
+.ml-15 {
+  margin-left: 15px;
+}
+
+.ml-18 {
+  margin-left: 18px;
+}
+
+.ml-20 {
+  margin-left: 20px;
+}
+
+.ml-25 {
+  margin-left: 25px;
+}
+
+.ml-30 {
+  margin-left: 30px;
+}
+
+.mr-5 {
+  margin-right: 5px;
+}
+
+.mr-10 {
+  margin-right: 10px;
+}
+
+.mr-15 {
+  margin-right: 15px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mr-25 {
+  margin-right: 25px;
+}
+
+.mr-30 {
+  margin-right: 30px;
+}
+
+.mt-2 {
+  margin-top: 2px;
+}
+
+.mt-4 {
+  margin-top: 4px;
+}
+
+.mt-5 {
+  margin-top: 5px;
+}
+
+.mt-7 {
+  margin-top: 7px;
+}
+
+.mt-8 {
+  margin-top: 8px;
+}
+
+.mt-9 {
+  margin-top: 9px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mt-11 {
+  margin-top: 11px;
+}
+
+.mt-5 {
+  margin-top: 5px !important;
+}
+
+.mt-10 {
+  margin-top: 10px !important;
+}
+
+.mt-15 {
+  margin-top: 15px !important;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mt-110 {
+  margin-top: 110px;
+}
+
+.mt-100 {
+  margin-top: 100px;
+}
+
+.mt-120 {
+  margin-top: 120px;
+}
+
+.mb-4 {
+  margin-bottom: 4px;
+}
+
+.mb-5 {
+  margin-bottom: 5px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.mb-15 {
+  margin-bottom: 15px;
+}
+
+.mb-20 {
+  margin-bottom: 20px !important;
+}
+
+.mb-25 {
+  margin-bottom: 25px;
+}
+
+.mx-10 {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.mx-13 {
+  margin-left: 13px;
+  margin-right: 13px;
+}
+
+.mx-20 {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.mx-auto {
+  margin: 0 auto;
+}
+
+.p-5 {
+  padding: 5px;
+}
+
+.p-10 {
+  padding: 10px !important;
+}
+
+.p-15 {
+  padding: 15px;
+}
+
+.p-30 {
+  padding: 30px !important;
+}
+
+.p-0 {
+  padding: 0 !important;
+}
+
+.pt-5 .py-5 {
+  padding-top: 5px !important;
+}
+
+.pt-5,
+.py-5 {
+  padding-top: 5px !important;
+}
+
+.pt-10,
+.py-10 {
+  padding-top: 10px !important;
+}
+
+.pt-15,
+.py-15 {
+  padding-top: 15px !important;
+}
+
+.pt-20,
+.py-20 {
+  padding-top: 20px !important;
+}
+
+.pt-50,
+.py-50 {
+  padding-top: 50px;
+}
+
+.pb-5,
+.py-5 {
+  padding-bottom: 5px !important;
+}
+
+.pb-10,
+.py-10 {
+  padding-bottom: 10px !important;
+}
+
+.pb-15,
+.py-15 {
+  padding-bottom: 15px !important;
+}
+
+.pb-20,
+.py-20 {
+  padding-bottom: 20px !important;
+}
+
+.pb-50,
+.py-50 {
+  padding-bottom: 50px;
+}
+
+.px-10 {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.px-15 {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.pr-15 {
+  padding-right: 15px;
+}
+
+.pr-55 {
+  padding-right: 55px;
+}
+
+.px-20 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+/* flex */
+.flex {
+  display: flex !important;
+}
+
+.justify-center {
+  justify-content: center !important;
+}
+
+.justify-start {
+  justify-content: start !important;
+}
+
+.justify-end {
+  justify-content: end !important;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.item-center {
+  align-items: center !important;
+}
+
+.item-start {
+  align-items: flex-start;
+}
+
+.item-end {
+  align-items: flex-end !important;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-direction {
+  flex-direction: column !important;
+  -webkit-flex-direction: column !important;
+}
+
+.flex-direction-row-reverse {
+  flex-direction: row-reverse !important;
+  -webkit-flex-direction: row-reverse !important;
+}
+
+.flex-shrink {
+  flex-shrink: 0;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.item-center {
+  align-items: center !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.w-100 {
+  width: 100% !important;
+}
+
+.h-100 {
+  height: 100% !important;
+}
+
+.font-weight-400 {
+  font-weight: 400;
+}
+
+.font-weight-500 {
+  font-weight: 500;
+}
+
+.font-weight-600 {
+  font-weight: 600;
+}
+
+/*  字体样式*/
+.font-family {
+  font-family: PingFangSC-Medium, Avenir, Helvetica, Arial, sans-serif !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+
+.text-font-theme {
+  color: #333333 !important;
+}
+
+.ios .lh-normal {
+  line-height: normal !important;
+}
+
+.timePicker .van-picker-column__item--selected {
+  font-size: 20px !important;
+}
+
+.ios .timePicker .van-picker-column__item--selected {
+  font-weight: 500;
+  font-family: @PingFangSC-Medium;
+}
+.android .timePicker .van-picker-column__item--selected {
+  font-weight: bold !important;
+}
+
+.ios .timePicker .van-picker-column__item--selected {
+  font-weight: 500;
+  font-family: @PingFangSC-Medium;
+}
+.android .timePicker .van-picker__frame::before,
+.android .timePicker .van-picker__frame::after {
+  font-weight: bold !important;
+}
+
+.ios .timePicker .van-picker__frame::before,
+.ios .timePicker .van-picker__frame::after {
+  font-weight: 500;
+  font-family: @PingFangSC-Medium;
+}
+
+// 选中区域去掉线条
+.timePicker .van-hairline-unset--top-bottom::after {
+  border-width: 0px;
+}
+
+/* 通用滑块样式：白色横向圆角胶囊 + 三道细握持线 */
+.slider-thumb {
+  width: 28px;
+  height: 20px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+
+  .grip {
+    display: block;
+    width: 1.5px;
+    height: 8px;
+    border-radius: 1px;
+    background: rgba(0, 0, 0, 0.2);
+    flex: none;
+
+    & + .grip {
+      margin-left: 2.5px;
+    }
+  }
+}

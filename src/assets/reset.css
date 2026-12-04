@@ -1,0 +1,14 @@
+.van-nav-bar .van-icon {
+  color: #000000;
+}
+.van-nav-bar__text {
+  color: #000000;
+}
+.van-picker__columns {
+  padding-left: 20%;
+  padding-right: 20%;
+}
+.van-picker__cancel,
+.van-picker__confirm {
+  color: #565656;
+}

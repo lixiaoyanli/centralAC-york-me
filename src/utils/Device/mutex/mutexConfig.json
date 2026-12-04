@@ -1,0 +1,3728 @@
+[
+  {
+    "categoryCode": "connector.device.type.aircondition.central",
+    "productCode": ["Default"],
+    "mutexBable": [
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启节能",
+        "functionCode": "connector.device.function.PowerSavingSwitch",
+        "commandCode": "connector.device.command.PowerSavingSwitch",
+        "attribute": "powerSavingSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启节能",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置节能",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能开启节能",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置节能",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "送风模式下不能开启节能",
+            "state": "{\"workMode\":\"3\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置节能",
+            "subErrorCode": "130208"
+          },
+          {
+            "blockDesc": "自动模式下不能开启节能",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置节能",
+            "subErrorCode": "130209"
+          },
+          {
+            "relCode": "NGMuMcosXRuRzjpE",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启节能时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启节能时自动关闭睡眠",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启节能时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启节能时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启节能时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节温度",
+        "functionCode": "connector.device.function.TemperatureControl.Modes",
+        "commandCode": "connector.device.command.SetTemperature",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能设置温度",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置温度",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能调温度",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置温度",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "节能开启时不能调温度",
+            "state": "{\"powerSavingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "节能功能已开启，无法设置温度",
+            "subErrorCode": "130201"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节风量",
+        "functionCode": "connector.device.function.WindSpeed",
+        "commandCode": "connector.device.command.SetWindSpeed",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能调节风量",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法调节风量",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能调风量",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风量",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "节能开启时不能调风量",
+            "state": "{\"powerSavingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "节能功能已开启，无法设置风量",
+            "subErrorCode": "130201"
+          },
+          {
+            "blockDesc": "静音开启时不能调风量",
+            "state": "{\"mute\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "静音功能已开启，无法设置风量",
+            "subErrorCode": "130203"
+          },
+          {
+            "blockDesc": "无风感开启时不能调风量",
+            "state": "{\"windlessSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "无风感开启时，无法设置风量",
+            "subErrorCode": "130204"
+          },
+          {
+            "blockDesc": "自然风开启时不能调风量",
+            "state": "{\"natrueWind\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自然风功能已开启，无法设置风量",
+            "subErrorCode": "130205"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "切换模式",
+        "functionCode": "connector.device.function.Modes",
+        "commandCode": "connector.device.command.SetModes",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能切换模式",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法切换模式",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能切",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置模式",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "切换模式时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭睡眠",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "关机",
+        "functionCode": "connector.device.function.PowerControl",
+        "commandCode": "connector.device.command.Power",
+        "attribute": "onAndOff",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "关机时自动关闭睡眠",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭健康",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "params": {
+              "healthModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"healthModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启静音",
+        "functionCode": "connector.device.function.Mute",
+        "commandCode": "connector.device.command.SetMute",
+        "attribute": "mute",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启静音",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置静音",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能开启静音",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置静音",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "自动模式下不能开启静音",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置静音",
+            "subErrorCode": "130209"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启静音时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启静音时自动关闭睡眠",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启静音时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启静音时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启睡眠",
+        "functionCode": "connector.device.function.SleepModeSwitch",
+        "commandCode": "connector.device.command.SleepModeSwitch",
+        "attribute": "sleepModeSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启睡眠",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置睡眠",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能开启睡眠",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置睡眠",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "自动模式下不能开启睡眠",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置睡眠",
+            "subErrorCode": "130209"
+          },
+          {
+            "blockDesc": "送风模式不能开启睡眠",
+            "state": "{\"workMode\":\"3\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置睡眠",
+            "subErrorCode": "130208"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启睡眠时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启睡眠时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启睡眠时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启睡眠时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启睡眠时自动调节风量",
+            "priority": 1,
+            "functionCode": "connector.device.function.WindSpeed",
+            "command": "connector.device.command.SetWindSpeed",
+            "params": {
+              "windSpeed": {
+                "value": "6"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"windSpeed\":\"6\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启睡眠时自动调节风量",
+            "priority": 2,
+            "functionCode": "connector.device.function.WindSpeed",
+            "command": "connector.device.command.SetWindSpeed",
+            "params": {
+              "windSpeed": {
+                "value": "3"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"windSpeed\":\"3\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "关闭健康",
+        "functionCode": "connector.device.function.HealthModeSwitch",
+        "commandCode": "connector.device.command.HealthModeSwitch",
+        "attribute": "healthModeSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "shurun1achealth0",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": -1
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启健康",
+        "functionCode": "connector.device.function.HealthModeSwitch",
+        "commandCode": "connector.device.command.HealthModeSwitch",
+        "attribute": "healthModeSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启健康",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置健康",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能开启健康",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置健康",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启健康时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启自然风",
+        "functionCode": "connector.device.function.NatrueWind",
+        "commandCode": "connector.device.command.SetNatrueWind",
+        "attribute": "natrueWind",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启自然风",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置自然风",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能开启自然风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置自然风",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "自动模式下不能开启自然风",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置自然风",
+            "subErrorCode": "130209"
+          },
+          {
+            "blockDesc": "除湿模式下不能开启自然风",
+            "state": "{\"workMode\":\"2\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置自然风",
+            "subErrorCode": "130211"
+          },
+          {
+            "blockDesc": "送风模式下不能开启自然风",
+            "state": "{\"workMode\":\"3\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置自然风",
+            "subErrorCode": "130208"
+          },
+          {
+            "blockDesc": "制热模式下不能开启自然风",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制热模式下，无法设置自然风",
+            "subErrorCode": "130212"
+          },
+          {
+            "blockDesc": "除湿模式下不能开启自然风",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置自然风",
+            "subErrorCode": "130214"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启自然风时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自然风时自动关闭睡眠",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自然风时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自然风时自动关闭健康",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "params": {
+              "healthModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"healthModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自然风时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启自清洁",
+        "functionCode": "connector.device.function.ClearSwitch",
+        "commandCode": "connector.device.command.ClearSwitch",
+        "attribute": "clearSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "开机时不能开启自清洁",
+            "state": "{\"powerStatus\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "开机时，无法设置自清洁",
+            "subErrorCode": "130210"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启自清洁时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.SleepModeSwitch",
+            "command": "connector.device.command.SleepModeSwitch",
+            "params": {
+              "sleepModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"sleepModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁时自动关闭健康",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "params": {
+              "healthModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"healthModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁时自动关闭自然风",
+            "priority": 1,
+            "functionCode": "connector.device.function.NatrueWind",
+            "command": "connector.device.command.SetNatrueWind",
+            "params": {
+              "natrueWind": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"natrueWind\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁时自动开机",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerControl",
+            "command": "connector.device.command.Power",
+            "params": {
+              "onAndOff": {
+                "value": "1"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"onAndOff\":\"1\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启自清洁时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "关闭自清洁",
+        "functionCode": "connector.device.function.ClearSwitch",
+        "commandCode": "connector.device.command.ClearSwitch",
+        "attribute": "clearSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "关闭自清洁时自动关机",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerControl",
+            "command": "connector.device.command.Power",
+            "params": {
+              "onAndOff": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"onAndOff\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启过滤网复位",
+        "functionCode": "connector.device.function.FilterResetSwitch",
+        "commandCode": "connector.device.command.setFilterResetSwitch",
+        "attribute": "filterResetSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能开启过滤网复位",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置过滤网复位",
+            "subErrorCode": "130206"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节上下风向",
+        "functionCode": "connector.device.function.UpDownWind.Direction.Hitachi1",
+        "commandCode": "connector.device.command.SetWindThrottle",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置上下出风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风向",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启上下送风时自动关闭3D风",
+            "priority": 1,
+            "functionCode": "connector.device.function.3DWindSwitch",
+            "command": "connector.device.command.3DWindSwitch",
+            "params": {
+              "3DWindSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"3DWindSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启上下送风时左右风不变",
+            "priority": 1,
+            "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi1",
+            "command": "connector.device.command.SetLeftRightWindAngle",
+            "params": {
+              "leftRightWindAngle": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{}",
+            "noticeMode": 0,
+            "noticeText": "",
+            "commandType": "2"
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节上下风向",
+        "functionCode": "connector.device.function.UpDownWind.Direction.Hitachi2",
+        "commandCode": "connector.device.command.SetWindThrottle",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置上下出风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风向",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启上下送风时自动关闭3D风",
+            "priority": 1,
+            "functionCode": "connector.device.function.3DWindSwitch",
+            "command": "connector.device.command.3DWindSwitch",
+            "params": {
+              "3DWindSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"3DWindSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启上下送风时左右风不变",
+            "priority": 1,
+            "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi2",
+            "command": "connector.device.command.SetLeftRightWindAngle",
+            "params": {
+              "leftRightWindAngle": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{}",
+            "noticeMode": 0,
+            "noticeText": "",
+            "commandType": "2"
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节3D风",
+        "functionCode": "connector.device.function.3DWindSwitch",
+        "commandCode": "connector.device.command.3DWindSwitch",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能更改3D风",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时不能更改3D风",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自清洁开启时不能设置3D风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置3D风",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节上下风向",
+        "functionCode": "connector.device.function.UpDownWind.Direction.Hitachi3",
+        "commandCode": "connector.device.command.SetWindThrottle",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置上下出风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风向",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启左右送风时自动关闭3D风",
+            "priority": 1,
+            "functionCode": "connector.device.function.3DWindSwitch",
+            "command": "connector.device.command.3DWindSwitch",
+            "params": {
+              "3DWindSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"3DWindSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启上下送风时左右风不变",
+            "priority": 1,
+            "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi3",
+            "command": "connector.device.command.SetLeftRightWindAngle",
+            "params": {
+              "leftRightWindAngle": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{}",
+            "noticeMode": 0,
+            "noticeText": "",
+            "commandType": "2"
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节左右风向",
+        "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi1",
+        "commandCode": "connector.device.command.SetLeftRightWindAngle",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置左右出风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风向",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启左右送风时自动关闭3D风",
+            "priority": 1,
+            "functionCode": "connector.device.function.3DWindSwitch",
+            "command": "connector.device.command.3DWindSwitch",
+            "params": {
+              "3DWindSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"3DWindSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启左右送风时上下风不变",
+            "priority": 1,
+            "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi1",
+            "command": "connector.device.command.SetWindThrottle",
+            "params": {
+              "windThrottle": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{}",
+            "noticeMode": 0,
+            "noticeText": "",
+            "commandType": "2"
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "调节左右风向",
+        "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi2",
+        "commandCode": "connector.device.command.SetLeftRightWindAngle",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置左右出风",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置风向",
+            "subErrorCode": "130206"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启左右送风时自动关闭3D风",
+            "priority": 1,
+            "functionCode": "connector.device.function.3DWindSwitch",
+            "command": "connector.device.command.3DWindSwitch",
+            "params": {
+              "3DWindSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{\"3DWindSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启左右送风时上下风不变",
+            "priority": 1,
+            "functionCode": "connector.device.function.LeftRightWindAngle.Hitachi2",
+            "command": "connector.device.command.SetWindThrottle",
+            "params": {
+              "windThrottle": {
+                "value": "0"
+              }
+            },
+            "execTogether": 1,
+            "state": "{}",
+            "noticeMode": 0,
+            "noticeText": "",
+            "commandType": "2"
+          }
+        ]
+      },
+      {
+        "partnerId": "1302",
+        "categoryCode": "connector.device.type.aircondition.central",
+        "productCode": "",
+        "desc": "开启辅热",
+        "functionCode": "connector.device.function.HeatSwitch",
+        "commandCode": "connector.device.command.SetHeatSwitch",
+        "attribute": "heatSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "自清洁开启时不能设置辅热",
+            "state": "{\"clearSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自清洁功能已开启，无法设置辅热",
+            "subErrorCode": "130206"
+          },
+          {
+            "blockDesc": "关机时不能开启辅热",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置辅热",
+            "subErrorCode": "130207"
+          },
+          {
+            "blockDesc": "自动模式下不能开启辅热",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置辅热",
+            "subErrorCode": "130212"
+          },
+          {
+            "blockDesc": "除湿模式下不能开启辅热",
+            "state": "{\"workMode\":\"2\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置辅热",
+            "subErrorCode": "130211"
+          },
+          {
+            "blockDesc": "除湿模式下不能开启辅热",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置辅热",
+            "subErrorCode": "130211"
+          },
+          {
+            "blockDesc": "送风模式下不能开启辅热",
+            "state": "{\"workMode\":\"3\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置辅热",
+            "subErrorCode": "130208"
+          },
+          {
+            "blockDesc": "制冷模式下不能开启辅热",
+            "state": "{\"workMode\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制冷模式下，无法设置辅热",
+            "subErrorCode": "130213"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "开启辅热时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "开启辅热时自动关闭自清洁",
+            "priority": 1,
+            "functionCode": "connector.device.function.ClearSwitch",
+            "command": "connector.device.command.ClearSwitch",
+            "params": {
+              "clearSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"clearSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryCode": "connector.device.type.freshairsystem.central",
+    "productCode": ["hitachiDcFs", "hitachi_cat1_ac_default"],
+    "mutexBable": [
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "切换模式",
+        "functionCode": "connector.device.function.Modes",
+        "commandCode": "connector.device.command.SetModes",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能切换模式",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法切换模式",
+            "subErrorCode": "100051"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "开启加湿",
+        "functionCode": "connector.device.function.HumidificationSwitch",
+        "commandCode": "connector.device.command.SetHumidificationSwitch",
+        "attribute": "humidificationSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启加湿",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置加湿",
+            "subErrorCode": "100051"
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "设置加湿功能时，自动设置健康功能",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "commandType": "2",
+            "params": {
+              "healthModeSwitch": {
+                "value": ""
+              }
+            },
+            "execTogether": 1,
+            "state": "",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "关机",
+        "functionCode": "connector.device.function.PowerControl",
+        "commandCode": "connector.device.command.Power",
+        "attribute": "onAndOff",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "关机时自动关闭加湿",
+            "priority": 1,
+            "functionCode": "connector.device.function.HumidificationSwitch",
+            "command": "connector.device.command.SetHumidificationSwitch",
+            "commandType": "",
+            "params": {
+              "humidificationSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"humidificationSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时自动关闭健康",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "commandType": "",
+            "params": {
+              "healthModeSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"healthModeSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "开启健康",
+        "functionCode": "connector.device.function.HealthModeSwitch",
+        "commandCode": "connector.device.command.HealthModeSwitch",
+        "attribute": "healthModeSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启健康",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置健康",
+            "subErrorCode": "100051"
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "设置健康功能时，自动设置加湿功能",
+            "priority": 1,
+            "functionCode": "connector.device.function.HumidificationSwitch",
+            "command": "connector.device.command.SetHumidificationSwitch",
+            "commandType": "2",
+            "params": {
+              "humidificationSwitch": {
+                "value": ""
+              }
+            },
+            "execTogether": 1,
+            "state": "",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "开机",
+        "functionCode": "connector.device.function.PowerControl",
+        "commandCode": "connector.device.command.Power",
+        "attribute": "onAndOff",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "关闭健康",
+        "functionCode": "connector.device.function.HealthModeSwitch",
+        "commandCode": "connector.device.command.HealthModeSwitch",
+        "attribute": "healthModeSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": [
+          {
+            "linkDesc": "设置健康功能时，自动设置加湿功能",
+            "priority": 1,
+            "functionCode": "connector.device.function.HumidificationSwitch",
+            "command": "connector.device.command.SetHumidificationSwitch",
+            "commandType": "2",
+            "params": {
+              "humidificationSwitch": {
+                "value": ""
+              }
+            },
+            "execTogether": 1,
+            "state": "",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.freshairsystem.central",
+        "productCode": "",
+        "desc": "关闭加湿",
+        "functionCode": "connector.device.function.HumidificationSwitch",
+        "commandCode": "connector.device.command.SetHumidificationSwitch",
+        "attribute": "humidificationSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": [
+          {
+            "linkDesc": "设置加湿功能时，自动设置健康功能",
+            "priority": 1,
+            "functionCode": "connector.device.function.HealthModeSwitch",
+            "command": "connector.device.command.HealthModeSwitch",
+            "commandType": "2",
+            "params": {
+              "healthModeSwitch": {
+                "value": ""
+              }
+            },
+            "execTogether": 1,
+            "state": "",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryCode": "connector.device.type.watersystem.central",
+    "productCode": ["hitachiRoomTemperatureController"],
+    "mutexBable": [
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开节能",
+        "functionCode": "connector.device.function.PowerSavingSwitch",
+        "commandCode": "connector.device.command.PowerSavingSwitch",
+        "attribute": "powerSavingSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启节能",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置节能",
+            "subErrorCode": "15001"
+          },
+          {
+            "blockDesc": "送风模式下不能开启节能",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置节能",
+            "subErrorCode": "15001"
+          },
+          {
+            "blockDesc": "自动模式下不能开启节能",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置节能\t",
+            "subErrorCode": "15002"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置节能",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置节能",
+            "subErrorCode": "15026"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开静音",
+        "functionCode": "connector.device.function.Mute",
+        "commandCode": "connector.device.command.SetMute",
+        "attribute": "mute",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启静音",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置静音",
+            "subErrorCode": "15007"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置静音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置静音",
+            "subErrorCode": "15027"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开辅热",
+        "functionCode": "connector.device.function.HeatSwitch",
+        "commandCode": "connector.device.command.SetHeatSwitch",
+        "attribute": "heatSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启辅热",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置辅热",
+            "subErrorCode": "15009"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置辅热",
+            "subErrorCode": "15010"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制冷模式下，无法设置辅热",
+            "subErrorCode": "15011"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置辅热",
+            "subErrorCode": "15013"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置辅热",
+            "subErrorCode": "15014"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置辅热",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置辅热",
+            "subErrorCode": "15028"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开地板干燥",
+        "functionCode": "connector.device.function.FloorDrying",
+        "commandCode": "connector.device.command.SetFloorDryingSwitch",
+        "attribute": "floorDryingSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "开机时不能开启地板干燥",
+            "state": "{\"powerStatus\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥仅能在关机状态下使用，请先关机",
+            "subErrorCode": "15020"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开自动水温",
+        "functionCode": "connector.device.function.AutoWaterTemp",
+        "commandCode": "connector.device.command.SetAutoWaterTempSwitch",
+        "attribute": "autoWaterTempSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时，无法设置自动水温",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置自动水温",
+            "subErrorCode": "15039"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置自动水温",
+            "subErrorCode": "15035"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制冷模式下，无法设置自动水温",
+            "subErrorCode": "15036"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风已开启，无法设置自动水温",
+            "subErrorCode": "15037"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿已开启，无法设置自动水温",
+            "subErrorCode": "15038"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置自动水温",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置自动水温",
+            "subErrorCode": "15029"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "取消节能",
+        "functionCode": "connector.device.function.PowerSavingSwitch",
+        "commandCode": "connector.device.command.PowerSavingSwitch",
+        "attribute": "powerSavingSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消节能",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消节能",
+            "subErrorCode": "15021"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "取消静音",
+        "functionCode": "connector.device.function.Mute",
+        "commandCode": "connector.device.command.SetMute",
+        "attribute": "mute",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消静音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消静音",
+            "subErrorCode": "15022"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "取消辅热",
+        "functionCode": "connector.device.function.HeatSwitch",
+        "commandCode": "connector.device.command.SetHeatSwitch",
+        "attribute": "heatSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消辅热",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消辅热",
+            "subErrorCode": "15023"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开地板干燥",
+        "functionCode": "connector.device.function.FloorDrying",
+        "commandCode": "connector.device.command.SetFloorDryingSwitch",
+        "attribute": "floorDryingSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "打开自动水温",
+        "functionCode": "connector.device.function.AutoWaterTemp",
+        "commandCode": "connector.device.command.SetAutoWaterTempSwitch",
+        "attribute": "autoWaterTempSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "关机",
+        "functionCode": "connector.device.function.PowerControl",
+        "commandCode": "connector.device.command.Power",
+        "attribute": "onAndOff",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "关机时时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "commandType": "1",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "commandType": "1",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "commandType": "1",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭地板干燥",
+            "priority": 1,
+            "functionCode": "connector.device.function.FloorDrying",
+            "command": "connector.device.command.SetFloorDryingSwitch",
+            "commandType": "1",
+            "params": {
+              "floorDryingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"floorDryingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭自动水温",
+            "priority": 1,
+            "functionCode": "connector.device.function.AutoWaterTemp",
+            "command": "connector.device.command.SetAutoWaterTempSwitch",
+            "commandType": "1",
+            "params": {
+              "autoWaterTempSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"autoWaterTempSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "定时",
+        "functionCode": "connector.device.function.PowerTimer.rt",
+        "commandCode": "connector.device.command.TimerStart.rt",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置定时",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置定时",
+            "subErrorCode": "15024"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "取消定时",
+        "functionCode": "connector.device.function.CancelTimer",
+        "commandCode": "connector.device.command.CancelTimer",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消定时",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消定时",
+            "subErrorCode": "15025"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "风量设置",
+        "functionCode": "connector.device.function.WindSpeed",
+        "commandCode": "connector.device.command.SetWindSpeed",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法调节风量",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法调节风量",
+            "subErrorCode": "15030"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightAutoSwitch",
+        "commandCode": "connector.device.command.SetPilotLightAuto",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯",
+            "subErrorCode": "15031"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightSwitch",
+        "commandCode": "connector.device.command.SetPilotLightSwitch",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯开关",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯开关",
+            "subErrorCode": "15032"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightBrightness",
+        "commandCode": "connector.device.command.PilotLightBrightness",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯亮度",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯亮度",
+            "subErrorCode": "15033"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "设置触控音开关",
+        "functionCode": "connector.device.function.TouchSoundSwitch",
+        "commandCode": "connector.device.command.SetTouchSoundSwitch",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置触控音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置触控音",
+            "subErrorCode": "15034"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "设置模式",
+        "functionCode": "connector.device.function.Modes",
+        "commandCode": "connector.device.command.SetModes",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能切换模式",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法切换模式",
+            "subErrorCode": "15009"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "切换模式时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "commandType": "1",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "commandType": "1",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "commandType": "1",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭地板干燥",
+            "priority": 1,
+            "functionCode": "connector.device.function.FloorDrying",
+            "command": "connector.device.command.SetFloorDryingSwitch",
+            "commandType": "1",
+            "params": {
+              "floorDryingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"floorDryingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭自动水温",
+            "priority": 1,
+            "functionCode": "connector.device.function.AutoWaterTemp",
+            "command": "connector.device.command.SetAutoWaterTempSwitch",
+            "commandType": "1",
+            "params": {
+              "autoWaterTempSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"autoWaterTempSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiRoomTemperatureController",
+        "desc": "设置温度",
+        "functionCode": "connector.device.function.TemperatureControl.Modes.2",
+        "commandCode": "connector.device.command.SetTemperature",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "节能开启时不能调温度",
+            "state": "{\"powerSavingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "节能功能已开启，无法设置温度",
+            "subErrorCode": "130201"
+          },
+          {
+            "relCode": "IqvbvhbQMTZUYDVw",
+            "state": "{\"dryRoomClearMethanalOn\":\"1\"}",
+            "allowSwitching": 0,
+            "switchActions": [
+              {
+                "command": ""
+              }
+            ],
+            "noticeMode": 2,
+            "noticeText": "除醛尚未运行完毕，如提前终止，空气中可能还会存在残留甲醛气体，确定要关闭场景吗？",
+            "priority": 4
+          }
+        ],
+        "linkedFunctions": []
+      }
+    ]
+  },
+  {
+    "categoryCode": "connector.device.type.watersystem.central",
+    "productCode": ["hitachiWaterTemperatureController"],
+    "mutexBable": [
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开节能",
+        "functionCode": "connector.device.function.PowerSavingSwitch",
+        "commandCode": "connector.device.command.PowerSavingSwitch",
+        "attribute": "powerSavingSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启节能",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置节能",
+            "subErrorCode": "15001"
+          },
+          {
+            "blockDesc": "送风模式下不能开启节能",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置节能",
+            "subErrorCode": "15001"
+          },
+          {
+            "blockDesc": "自动模式下不能开启节能",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置节能\t",
+            "subErrorCode": "15002"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置节能",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置节能",
+            "subErrorCode": "15026"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开静音",
+        "functionCode": "connector.device.function.Mute",
+        "commandCode": "connector.device.command.SetMute",
+        "attribute": "mute",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启静音",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置静音",
+            "subErrorCode": "15007"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置静音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置静音",
+            "subErrorCode": "15027"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开辅热",
+        "functionCode": "connector.device.function.HeatSwitch",
+        "commandCode": "connector.device.command.SetHeatSwitch",
+        "attribute": "heatSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能开启辅热",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置辅热",
+            "subErrorCode": "15009"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置辅热",
+            "subErrorCode": "15010"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制冷模式下，无法设置辅热",
+            "subErrorCode": "15011"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风模式下，无法设置辅热",
+            "subErrorCode": "15013"
+          },
+          {
+            "blockDesc": "只有制热模式可开启辅热",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿模式下，无法设置辅热",
+            "subErrorCode": "15014"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置辅热",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置辅热",
+            "subErrorCode": "15028"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开地板干燥",
+        "functionCode": "connector.device.function.FloorDrying",
+        "commandCode": "connector.device.command.SetFloorDryingSwitch",
+        "attribute": "floorDryingSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "开机时不能开启地板干燥",
+            "state": "{\"powerStatus\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥仅能在关机状态下使用，请先关机",
+            "subErrorCode": "15020"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开自动水温",
+        "functionCode": "connector.device.function.AutoWaterTemp",
+        "commandCode": "connector.device.command.SetAutoWaterTempSwitch",
+        "attribute": "autoWaterTempSwitch",
+        "attrValueSet": "[\"1\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时，无法设置自动水温",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法设置自动水温",
+            "subErrorCode": "15039"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "自动模式下，无法设置自动水温",
+            "subErrorCode": "15035"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "制冷模式下，无法设置自动水温",
+            "subErrorCode": "15036"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"4\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "送风已开启，无法设置自动水温",
+            "subErrorCode": "15037"
+          },
+          {
+            "blockDesc": "只有在制热、地暖模式下可设定“自动水温”",
+            "state": "{\"workMode\":\"5\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "除湿已开启，无法设置自动水温",
+            "subErrorCode": "15038"
+          },
+          {
+            "blockDesc": "地板干燥已开启，无法设置自动水温",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置自动水温",
+            "subErrorCode": "15029"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "取消节能",
+        "functionCode": "connector.device.function.PowerSavingSwitch",
+        "commandCode": "connector.device.command.PowerSavingSwitch",
+        "attribute": "powerSavingSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消节能",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消节能",
+            "subErrorCode": "15021"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "取消静音",
+        "functionCode": "connector.device.function.Mute",
+        "commandCode": "connector.device.command.SetMute",
+        "attribute": "mute",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消静音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消静音",
+            "subErrorCode": "15022"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "取消辅热",
+        "functionCode": "connector.device.function.HeatSwitch",
+        "commandCode": "connector.device.command.SetHeatSwitch",
+        "attribute": "heatSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消辅热",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消辅热",
+            "subErrorCode": "15023"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开地板干燥",
+        "functionCode": "connector.device.function.FloorDrying",
+        "commandCode": "connector.device.command.SetFloorDryingSwitch",
+        "attribute": "floorDryingSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "打开自动水温",
+        "functionCode": "connector.device.function.AutoWaterTemp",
+        "commandCode": "connector.device.command.SetAutoWaterTempSwitch",
+        "attribute": "autoWaterTempSwitch",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "关机",
+        "functionCode": "connector.device.function.PowerControl",
+        "commandCode": "connector.device.command.Power",
+        "attribute": "onAndOff",
+        "attrValueSet": "[\"0\"]",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [],
+        "linkedFunctions": [
+          {
+            "linkDesc": "关机时时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "commandType": "1",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "commandType": "1",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "commandType": "1",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭地板干燥",
+            "priority": 1,
+            "functionCode": "connector.device.function.FloorDrying",
+            "command": "connector.device.command.SetFloorDryingSwitch",
+            "commandType": "1",
+            "params": {
+              "floorDryingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"floorDryingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "关机时时自动关闭自动水温",
+            "priority": 1,
+            "functionCode": "connector.device.function.AutoWaterTemp",
+            "command": "connector.device.command.SetAutoWaterTempSwitch",
+            "commandType": "1",
+            "params": {
+              "autoWaterTempSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"autoWaterTempSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "定时",
+        "functionCode": "connector.device.function.PowerTimer.rt",
+        "commandCode": "connector.device.command.TimerStart.rt",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置定时",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置定时",
+            "subErrorCode": "15024"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "取消定时",
+        "functionCode": "connector.device.function.CancelTimer",
+        "commandCode": "connector.device.command.CancelTimer",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法取消定时",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法取消定时",
+            "subErrorCode": "15025"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "风量设置",
+        "functionCode": "connector.device.function.WindSpeed",
+        "commandCode": "connector.device.command.SetWindSpeed",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法调节风量",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法调节风量",
+            "subErrorCode": "15030"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightAutoSwitch",
+        "commandCode": "connector.device.command.SetPilotLightAuto",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯",
+            "subErrorCode": "15031"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightSwitch",
+        "commandCode": "connector.device.command.SetPilotLightSwitch",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯开关",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯开关",
+            "subErrorCode": "15032"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "指示灯设置",
+        "functionCode": "connector.device.function.PilotLightBrightness",
+        "commandCode": "connector.device.command.PilotLightBrightness",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置指示灯亮度",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置指示灯亮度",
+            "subErrorCode": "15033"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "设置触控音开关",
+        "functionCode": "connector.device.function.TouchSoundSwitch",
+        "commandCode": "connector.device.command.SetTouchSoundSwitch",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置触控音",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置触控音",
+            "subErrorCode": "15034"
+          }
+        ],
+        "linkedFunctions": []
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "设置模式",
+        "functionCode": "connector.device.function.Modes",
+        "commandCode": "connector.device.command.SetModes",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "关机时不能切换模式",
+            "state": "{\"powerStatus\":\"0\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "关机时，无法切换模式",
+            "subErrorCode": "15009"
+          }
+        ],
+        "linkedFunctions": [
+          {
+            "linkDesc": "切换模式时自动关闭节能",
+            "priority": 1,
+            "functionCode": "connector.device.function.PowerSavingSwitch",
+            "command": "connector.device.command.PowerSavingSwitch",
+            "commandType": "1",
+            "params": {
+              "powerSavingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"powerSavingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭静音",
+            "priority": 1,
+            "functionCode": "connector.device.function.Mute",
+            "command": "connector.device.command.SetMute",
+            "commandType": "1",
+            "params": {
+              "mute": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"mute\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭辅热",
+            "priority": 1,
+            "functionCode": "connector.device.function.HeatSwitch",
+            "command": "connector.device.command.SetHeatSwitch",
+            "commandType": "1",
+            "params": {
+              "heatSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"heatSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭地板干燥",
+            "priority": 1,
+            "functionCode": "connector.device.function.FloorDrying",
+            "command": "connector.device.command.SetFloorDryingSwitch",
+            "commandType": "1",
+            "params": {
+              "floorDryingSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"floorDryingSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          },
+          {
+            "linkDesc": "切换模式时自动关闭自动水温",
+            "priority": 1,
+            "functionCode": "connector.device.function.AutoWaterTemp",
+            "command": "connector.device.command.SetAutoWaterTempSwitch",
+            "commandType": "1",
+            "params": {
+              "autoWaterTempSwitch": {
+                "value": "0"
+              }
+            },
+            "execTogether": 0,
+            "state": "{\"autoWaterTempSwitch\":\"0\"}",
+            "noticeMode": 0,
+            "noticeText": ""
+          }
+        ]
+      },
+      {
+        "partnerId": "10005",
+        "categoryCode": "connector.device.type.watersystem.central",
+        "productCode": "hitachiWaterTemperatureController",
+        "desc": "设置温度",
+        "functionCode": "connector.device.function.TemperatureControl.Modes.2",
+        "commandCode": "connector.device.command.SetTemperature",
+        "attribute": "",
+        "attrValueSet": "",
+        "attrValueRange": "",
+        "disable": 0,
+        "blockingStates": [
+          {
+            "blockDesc": "地板干燥已开启，无法设置温度",
+            "state": "{\"floorDryingSwitch\":\"1\"}",
+            "allowSwitching": "0",
+            "switchActions": null,
+            "noticeMode": 1,
+            "noticeText": "地板干燥已开启，无法设置温度",
+            "subErrorCode": "15034"
+          }
+        ],
+        "linkedFunctions": []
+      }
+    ]
+  }
+]

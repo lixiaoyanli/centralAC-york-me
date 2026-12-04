@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1,maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <link rel="icon" href="data:;base64,=" type="image/x-icon" />
+    <% if (VUE_APP_V_CONSOLE==='true') { %>
+    <script src="<%= BASE_URL %>vconsole.min.js"></script>
+    <script>
+      new VConsole();
+    </script>
+    <% } %>
+    <title><%= htmlWebpackPlugin.options.title %></title>
+    <script>
+      /* 客户端 */
+      window.APP_CONFIG = {
+        // 字符串字面量（用引号）： '<%= VUE_APP_VERSION %>'
+        VUE_APP_VERSION: '<%= VUE_APP_VERSION %>',
+        VUE_APP_JHL_DOMAIN: '<%= VUE_APP_JHL_DOMAIN %>',
+        VUE_APP_API_WG_DOMAIN: '<%= VUE_APP_WG_API_DOMAIN %>',
+        VUE_APP_OLD_WG_API_DOMAIN: '<%= VUE_APP_OLD_WG_API_DOMAIN %>',
+        VUE_APP_STATIC_FILE_PATH: '<%= VUE_APP_STATIC_FILE_PATH %>',
+        VUE_APP_STATIC_TEST_FILE_PATH: '<%= VUE_APP_STATIC_TEST_FILE_PATH %>',
+        VUE_APP_JHL_API_DOMAIN: '<%= VUE_APP_JHL_API_DOMAIN %>',
+        VUE_APP_HIVIP_SIGN_DOMAIN: '<%= VUE_APP_HIVIP_SIGN_DOMAIN %>',
+        // 其他字面量（不用引号）： <%= VUE_APP_DEVELOPMENT %>
+        VUE_APP_STATUS_DEBOUNCE_DEALY: <%= VUE_APP_STATUS_DEBOUNCE_DEALY %>,
+        // 仅开发时注入的参数， 避免安全问题
+        VUE_APP_STATUS_DEBOUNCE_DEALY: <%= VUE_APP_STATUS_DEBOUNCE_DEALY %>,
+        <% if (VUE_APP_DEVELOPMENT==='true') { %>
+        VUE_APP_DEVELOPMENT: <%= VUE_APP_DEVELOPMENT %>,
+        <% } %>
+      };
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <strong>
+        We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please
+        enable it to continue.
+      </strong>
+    </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+  </body>
+</html>

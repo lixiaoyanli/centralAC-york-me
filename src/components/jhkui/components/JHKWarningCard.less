@@ -1,0 +1,156 @@
+@import '../assets/css/JHKBrandThemeLess.less';
+@import '../assets/css/JHKPublicLess.less';
+
+.swipe-content {
+  margin-left: 14px;
+  margin-right: 14px;
+  position: relative;
+  font-family: @PingFangSC-Regular;
+  font-weight: 400;
+  color: #ffffff;
+  border-radius: 16px;
+  text-align: left;
+  background-color: @warn-card-background-color;
+  display: flex;
+  align-items: center;
+  padding: 11px 12px;
+}
+// 中尺寸（bigIcon 且单行文案）：上下内边距收紧到 8px
+.swipe-content-middle {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.swipe-content-info {
+  background-color: @warn-info-card-background-color !important;
+}
+.warn-right {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  z-index: 3;
+}
+.other-button {
+  flex: none;
+  margin-right: 10px;
+  font-size: 12px;
+  color: #133030;
+  padding: 3px 10px;
+  box-sizing: border-box;
+  line-height: 16px;
+  background: #ffffff;
+  border-radius: 13.5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.warn-img {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // 图标尺寸统一跟随容器（100%），容器多大图标就多大：
+  // - 组件自带默认图标走 .warn-icon；
+  // - 消费方 #leftIcon slot 图标携带消费方 scope hash，scoped 下普通后代选择器匹配不到，
+  //   仍需 /deep/ 穿透。
+  .warn-icon {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  /deep/ img {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  // bigIcon=true 时图标尺寸跟随文案行数：单行 24×24、两行及以上 28×28，内部 img 跟随容器；
+  &.warn-img-middle {
+    width: 24px;
+    height: 24px;
+  }
+  &.warn-img-big {
+    width: 28px;
+    height: 28px;
+  }
+}
+.warn-text {
+  flex: 1;
+  line-height: 18.5px;
+  font-size: 13px;
+  margin-right: 10px;
+}
+
+/**
+* asko品牌风格
+*/
+.asko {
+  background-color: @asko-warn-card-background-color;
+  position: relative;
+  .swipe-content::before {
+    content: ' ';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    border-radius: 24px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transform-origin: 0 0;
+    transform: scale(0.5);
+  }
+}
+.asko-info {
+  background-color: @asko-warn-info-card-background-color;
+  border: 1px solid rgba(255, 195, 195, 0.1);
+  padding: 10px 12px;
+}
+/**
+* gorenje品牌风格
+*/
+.gorenje {
+  background-color: @gorenje-warn-card-background-color;
+}
+.gorenje-info {
+  background-color: @gorenje-warn-info-card-background-color;
+}
+
+@supports ((-webkit-backdrop-filter: blur(2px)) or (backdrop-filter: blur(2px))) {
+  .ios {
+    .gorenje {
+      background: @gorenje-warn-card-background-color; /* Slightly transparent */
+      backdrop-filter: blur(2px); /* Apply the blur effect */
+      -webkit-backdrop-filter: blur(2px); /* For Safari */
+    }
+  }
+}
+
+@supports ((-webkit-backdrop-filter: blur(2px)) or (backdrop-filter: blur(2px))) {
+  .android {
+    .gorenje {
+      background: @gorenje-warn-card-background-color; /* Slightly transparent */
+      backdrop-filter: blur(2px); /* Apply the blur effect */
+      -webkit-backdrop-filter: blur(2px); /* For Safari */
+    }
+  }
+}
+@supports ((-webkit-backdrop-filter: blur(2px)) or (backdrop-filter: blur(2px))) {
+  .ios {
+    .gorenje-info {
+      background: @gorenje-warn-info-card-background-color; /* Slightly transparent */
+      backdrop-filter: blur(2px); /* Apply the blur effect */
+      -webkit-backdrop-filter: blur(2px); /* For Safari */
+    }
+  }
+}
+
+@supports ((-webkit-backdrop-filter: blur(2px)) or (backdrop-filter: blur(2px))) {
+  .android {
+    .gorenje-info {
+      background: @gorenje-warn-info-card-background-color; /* Slightly transparent */
+      backdrop-filter: blur(2px); /* Apply the blur effect */
+      -webkit-backdrop-filter: blur(2px); /* For Safari */
+    }
+  }
+}

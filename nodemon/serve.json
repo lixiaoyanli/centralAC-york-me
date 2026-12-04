@@ -1,0 +1,4 @@
+{
+  "watch": ["vue.config.js", ".env", ".env.development", ".env.development.local"],
+  "exec": "vue-cli-service serve"
+}
